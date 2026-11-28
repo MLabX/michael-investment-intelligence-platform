@@ -880,6 +880,16 @@
       "last_seen": "2026-11-25",
       "title": "NASA seeks to begin \u2018intergalactic freight network\u2019 with $1.3 billion block purchase of rockets, orbital transfer vehicles"
     },
+    "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/": {
+      "content_hash": "b0d7eb2afc26d564",
+      "last_seen": "2026-11-29",
+      "title": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station"
+    },
+    "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/": {
+      "content_hash": "fd5f912e7751b352",
+      "last_seen": "2026-11-29",
+      "title": "Live coverage: SpaceX to launch satellites for U.S. Space Force\u2019s data network"
+    },
     "https://spacenews.com/advice-for-optimizing-the-space-industry-with-laura-crabtree/": {
       "content_hash": "1d666c87d7aa9561",
       "last_seen": "2026-10-31",
@@ -1122,7 +1132,7 @@
     },
     "https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/": {
       "content_hash": "32f1ad9ecfd899be",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "title": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates"
     },
     "https://spacenews.com/h3-successfully-returns-to-flight/": {
@@ -2445,6 +2455,11 @@
       "last_seen": "2026-10-28",
       "title": "Google Deepmind's Genie 4 puts a modern spin on agent designs that predate LLMs"
     },
+    "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/": {
+      "content_hash": "f29d6e80da581d35",
+      "last_seen": "2026-11-29",
+      "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs"
+    },
     "https://the-decoder.com/google-deepminds-weathernext-predicts-cyclone-tracks-and-intensity-at-the-same-time/": {
       "content_hash": "a9bd244e791ff7cf",
       "last_seen": "2026-08-10",
@@ -2947,7 +2962,7 @@
     },
     "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/": {
       "content_hash": "88bf3c3a2dbd57ed",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "title": "OpenAI is building \"Athena\" data platform to cut down on AI agent guesswork"
     },
     "https://the-decoder.com/openai-is-now-using-ai-to-attack-its-own-ai-and-its-working-better-than-humans-ever-did/": {
@@ -4140,6 +4155,11 @@
       "last_seen": "2026-11-27",
       "title": "Will Solomon Islands\u2019 Australia treaty prompt China to rethink its Pacific strategy?"
     },
+    "https://www.scmp.com/news/china/diplomacy/article/3376012/saudi-blockbuster-7-dogs-lands-china-cultural-ties-grow": {
+      "content_hash": "4ae737c832481b35",
+      "last_seen": "2026-11-29",
+      "title": "Saudi blockbuster 7 Dogs lands in China as cultural ties grow"
+    },
     "https://www.scmp.com/news/china/diplomacy/article/3376066/china-and-india-hold-fresh-border-talks-both-boost-military-readiness-winter": {
       "content_hash": "aa76a73b504cfcce",
       "last_seen": "2026-11-28",
@@ -4469,6 +4489,11 @@
       "content_hash": "c2023fccce008547",
       "last_seen": "2026-11-08",
       "title": "Trump\u2019s war secretary Hegseth and Pacific Command chief Paparo may \u2018soon visit China\u2019"
+    },
+    "https://www.scmp.com/news/china/military/article/3376138/zhuhai-air-show-chinas-j-35a-stealth-jet-and-delayed-ma700-turboprop-take-spotlight": {
+      "content_hash": "741424eba97d98d7",
+      "last_seen": "2026-11-29",
+      "title": "Zhuhai air show: China\u2019s J-35A stealth jet and delayed MA700 turboprop take the spotlight"
     },
     "https://www.scmp.com/news/china/politics/article/3357005/surge-ai-related-court-cases-fuels-calls-china-clarify-its-laws?utm_source=rss_feed": {
       "content_hash": "e740520ba526f22d",
@@ -5410,6 +5435,11 @@
       "last_seen": "2026-11-23",
       "title": "Lu Xun\u2019s Overlooked Translations That Shaped Modern Chinese Literature"
     },
+    "https://www.sixthtone.com/news/1019318/a chinese university\u2019s new weekly allowance: 100 million ai tokens": {
+      "content_hash": "697fd0db297bd19e",
+      "last_seen": "2026-11-29",
+      "title": "A Chinese University\u2019s New Weekly Allowance: 100 Million AI Tokens"
+    },
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/": {
       "content_hash": "d47907333eec59fe",
       "last_seen": "2026-06-20",
@@ -6101,5 +6131,5 @@
       "title": "Zoox unveils production-ready robotaxi for U.S. expansion"
     }
   },
-  "updated_at": "2026-11-27T20:10:09.305041+00:00"
+  "updated_at": "2026-11-28T20:09:29.031710+00:00"
 }
