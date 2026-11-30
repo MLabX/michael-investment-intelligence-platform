@@ -110,6 +110,11 @@
       "last_seen": "2026-10-22",
       "title": "OpenAI's latest AI models are coming to Google Cloud and Antigravity"
     },
+    "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/": {
+      "content_hash": "3684e8901e939c9e",
+      "last_seen": "2026-12-01",
+      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns"
+    },
     "https://arstechnica.com/ai/2026/11/faa-expands-ai-advice-to-manage-air-traffic-congestion-across-entire-us-airspace/": {
       "content_hash": "e48d335a7605464e",
       "last_seen": "2026-11-14",
@@ -1840,6 +1845,11 @@
       "last_seen": "2026-06-18",
       "title": "Amazon, Nvidia, and AMD bet $310 million on AI startup building 3D world models"
     },
+    "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/": {
+      "content_hash": "27df461c4d7cc18d",
+      "last_seen": "2026-12-01",
+      "title": "Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027"
+    },
     "https://the-decoder.com/amd-acquires-taalas-a-startup-that-bakes-ai-models-directly-into-silicon/": {
       "content_hash": "b55bc3a036ef7a59",
       "last_seen": "2026-08-09",
@@ -1934,6 +1944,11 @@
       "content_hash": "59dac72fbb7e5fe3",
       "last_seen": "2026-11-19",
       "title": "Anthropic, OpenAI, and Google models readily marked medics, journalists, and surrendering soldiers as kamikaze drone targets"
+    },
+    "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/": {
+      "content_hash": "177b2611f9b11924",
+      "last_seen": "2026-12-01",
+      "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation"
     },
     "https://the-decoder.com/anthropic-plans-fund-for-workers-threatened-by-ai-musk-counters-with-spacex-shares-for-children/": {
       "content_hash": "ee5409a3a4ce3ff6",
@@ -4190,6 +4205,16 @@
       "last_seen": "2026-11-30",
       "title": "Chinese and Japanese think tanks resume talks after row over Takaichi remarks"
     },
+    "https://www.scmp.com/news/china/diplomacy/article/3376313/north-korean-leader-kim-jong-uns-china-trip-linked-xi-trump-summit": {
+      "content_hash": "98f16efe9d32d10c",
+      "last_seen": "2026-12-01",
+      "title": "Is North Korean leader Kim Jong-un\u2019s China trip linked to the Xi-Trump summit?"
+    },
+    "https://www.scmp.com/news/china/diplomacy/article/3376329/europes-far-right-surge-and-china-why-beijing-must-look-beyond-pure-pragmatism": {
+      "content_hash": "3cad5ee455f5e469",
+      "last_seen": "2026-12-01",
+      "title": "Europe\u2019s far-right surge and China: why Beijing must look beyond pure pragmatism"
+    },
     "https://www.scmp.com/news/china/military/article/3356267/china-urged-fast-track-carrier-fleet-upgrades-japan-boosts-strike-power?utm_source=rss_feed": {
       "content_hash": "9c8c00425572b6d2",
       "last_seen": "2026-06-08",
@@ -5645,6 +5670,16 @@
       "last_seen": "2026-11-27",
       "title": "The Download: Better bionic hands and AI\u2019s natural-gas boom"
     },
+    "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/": {
+      "content_hash": "3422abaf9425a1ce",
+      "last_seen": "2026-12-01",
+      "title": "AI learns from us. How can we learn from AI?"
+    },
+    "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/": {
+      "content_hash": "2e361318848eaf34",
+      "last_seen": "2026-12-01",
+      "title": "The Download: AI\u2019s prediction revolution and Starlink\u2019s Iran controversy"
+    },
     "https://www.therobotreport.com/2026-robotics-handbook-looks-at-humanoids/": {
       "content_hash": "af9c2d7e5c9c7d6b",
       "last_seen": "2026-10-30",
@@ -6145,6 +6180,11 @@
       "last_seen": "2026-10-10",
       "title": "Why humanoid robot demos still fail the generalization test"
     },
+    "https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/": {
+      "content_hash": "1b17dc4a88dd1073",
+      "last_seen": "2026-12-01",
+      "title": "Why humanoids need more than position feedback"
+    },
     "https://www.therobotreport.com/why-opportunity-charging-is-winning-as-robot-fleets-scale/": {
       "content_hash": "e264aacbcb42e886",
       "last_seen": "2026-10-18",
@@ -6166,5 +6206,5 @@
       "title": "Zoox unveils production-ready robotaxi for U.S. expansion"
     }
   },
-  "updated_at": "2026-11-29T20:10:10.278286+00:00"
+  "updated_at": "2026-11-30T20:10:55.988221+00:00"
 }
