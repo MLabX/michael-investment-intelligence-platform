@@ -630,6 +630,16 @@
       "last_seen": "2026-11-28",
       "title": "A Failure-Driven Data Flywheel for Post-Training Vision-Language-Action Models"
     },
+    "https://arxiv.org/abs/2611.35777": {
+      "content_hash": "af725ec8a8a97be2",
+      "last_seen": "2026-12-02",
+      "title": "Bayesian Evidence Fusion for Uncertainty Quantification of AI Agents"
+    },
+    "https://arxiv.org/abs/2611.36182": {
+      "content_hash": "fcd51888d5910b9f",
+      "last_seen": "2026-12-02",
+      "title": "Automating Domain Model Generation and Refinements for LLM-Symbolic Planning via Semantic-Enriched Agentic Framework"
+    },
     "https://content.knowledgehub.wiley.com/hiphi-a-large-scale-benchmark-for-high-precision-human-motion-and-object-interaction/": {
       "content_hash": "64d4dbc6dfd5ba4c",
       "last_seen": "2026-10-08",
@@ -3135,6 +3145,11 @@
       "last_seen": "2026-06-12",
       "title": "OpenAI vs. Anthropic: A price war over API tokens is brewing"
     },
+    "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/": {
+      "content_hash": "265396dcabc86829",
+      "last_seen": "2026-12-02",
+      "title": "OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness"
+    },
     "https://the-decoder.com/openai-warns-that-upcoming-ai-systems-could-outpace-safety-checks-and-urges-rivals-to-agree-on-shared-limits/": {
       "content_hash": "0f7032899f79fcb6",
       "last_seen": "2026-11-24",
@@ -3499,6 +3514,11 @@
       "content_hash": "2266949baeb5e9dd",
       "last_seen": "2026-09-30",
       "title": "UK AI Security Institute finds GPT-6 Astra's rogue attack rate jumped fivefold over its predecessor"
+    },
+    "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/": {
+      "content_hash": "ae6a84a9d2294288",
+      "last_seen": "2026-12-02",
+      "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards"
     },
     "https://the-decoder.com/ukraine-opens-its-massive-labeled-battlefield-dataset-to-british-firms-in-a-landmark-ai-weapons-partnership/": {
       "content_hash": "8fc75fc806700c91",
@@ -4214,6 +4234,16 @@
       "content_hash": "3cad5ee455f5e469",
       "last_seen": "2026-12-01",
       "title": "Europe\u2019s far-right surge and China: why Beijing must look beyond pure pragmatism"
+    },
+    "https://www.scmp.com/news/china/diplomacy/article/3376460/snubbing-trump-courting-xi-how-kim-jong-uns-beijing-visit-shaped-asian-security": {
+      "content_hash": "8da1f9b1c1fedf7d",
+      "last_seen": "2026-12-02",
+      "title": "Snubbing Trump, courting Xi: how Kim Jong-un\u2019s Beijing visit is shaped by Asian security"
+    },
+    "https://www.scmp.com/news/china/diplomacy/article/3376466/north-koreas-kim-jong-un-receives-grand-welcome-first-state-visit-china": {
+      "content_hash": "3a47baeb79e01551",
+      "last_seen": "2026-12-02",
+      "title": "North Korea\u2019s Kim Jong-un receives grand welcome for first state visit to China"
     },
     "https://www.scmp.com/news/china/military/article/3356267/china-urged-fast-track-carrier-fleet-upgrades-japan-boosts-strike-power?utm_source=rss_feed": {
       "content_hash": "9c8c00425572b6d2",
@@ -5680,6 +5710,16 @@
       "last_seen": "2026-12-01",
       "title": "The Download: AI\u2019s prediction revolution and Starlink\u2019s Iran controversy"
     },
+    "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/": {
+      "content_hash": "00a30e47afbbf4d8",
+      "last_seen": "2026-12-02",
+      "title": "Raising the stakes for enterprise networks with AI modernization"
+    },
+    "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/": {
+      "content_hash": "fef817ec94de3967",
+      "last_seen": "2026-12-02",
+      "title": "Securing the enterprise with AI detection and response"
+    },
     "https://www.therobotreport.com/2026-robotics-handbook-looks-at-humanoids/": {
       "content_hash": "af9c2d7e5c9c7d6b",
       "last_seen": "2026-10-30",
@@ -6206,5 +6246,5 @@
       "title": "Zoox unveils production-ready robotaxi for U.S. expansion"
     }
   },
-  "updated_at": "2026-11-30T20:10:55.988221+00:00"
+  "updated_at": "2026-12-01T20:14:26.305940+00:00"
 }
