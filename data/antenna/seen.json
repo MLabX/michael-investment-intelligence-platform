@@ -980,6 +980,11 @@
       "last_seen": "2026-06-20",
       "title": "Austrian propulsion startup joins sovereign space funding surge"
     },
+    "https://spacenews.com/basalt-space-why-were-here/": {
+      "content_hash": "48e8a7b09d8faa25",
+      "last_seen": "2026-12-03",
+      "title": "Basalt Space: Why we\u2019re here."
+    },
     "https://spacenews.com/bipartisan-senate-bill-would-sharpen-space-force-training-for-conflict-with-china/": {
       "content_hash": "2b3f6b1c501076f1",
       "last_seen": "2026-08-08",
@@ -1545,6 +1550,11 @@
       "last_seen": "2026-06-17",
       "title": "Tianwen-2 makes series of burns on approach to asteroid, according to radio tracking"
     },
+    "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/": {
+      "content_hash": "cd866ddf58caa2bb",
+      "last_seen": "2026-12-03",
+      "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit"
+    },
     "https://spacenews.com/u-k-government-preparing-to-release-new-space-strategy/": {
       "content_hash": "5d30ebc5a955ecb2",
       "last_seen": "2026-07-15",
@@ -1849,6 +1859,11 @@
       "content_hash": "237a2643d20290e9",
       "last_seen": "2026-08-29",
       "title": "Always-on and self-starting AI agents might be OpenAI's next big play"
+    },
+    "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/": {
+      "content_hash": "df8e2e07047ce3c7",
+      "last_seen": "2026-12-03",
+      "title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028"
     },
     "https://the-decoder.com/amazon-nvidia-and-amd-bet-310-million-on-ai-startup-building-3d-world-models/": {
       "content_hash": "bf551f35bfd2c919",
@@ -2990,6 +3005,11 @@
       "last_seen": "2026-09-12",
       "title": "OpenAI floats a shared AI slowdown, takes it to Congress"
     },
+    "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/": {
+      "content_hash": "7070db94b59baadf",
+      "last_seen": "2026-12-03",
+      "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers"
+    },
     "https://the-decoder.com/openai-goes-full-china-pricing-mode-with-an-80-percent-cut-to-its-most-affordable-gpt-5-6-model/": {
       "content_hash": "51dafd1eee69b19a",
       "last_seen": "2026-07-31",
@@ -3625,6 +3645,11 @@
       "last_seen": "2026-11-22",
       "title": "Federal Reserve announces College Fed Challenge winners"
     },
+    "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm": {
+      "content_hash": "143332feb02ce20c",
+      "last_seen": "2026-12-03",
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure"
+    },
     "https://www.scmp.com/business/china-business/article/3357699/cross-border-biotech-deals-grow-more-complex-us-targets-china-investment-links?utm_source=rss_feed": {
       "content_hash": "369af876d2f02177",
       "last_seen": "2026-06-22",
@@ -4244,6 +4269,11 @@
       "content_hash": "3a47baeb79e01551",
       "last_seen": "2026-12-02",
       "title": "North Korea\u2019s Kim Jong-un receives grand welcome for first state visit to China"
+    },
+    "https://www.scmp.com/news/china/diplomacy/article/3376544/xi-jinping-pledges-closer-party-ties-north-korea-during-kim-jong-uns-historic-visit": {
+      "content_hash": "d1726f3fd4fa97d2",
+      "last_seen": "2026-12-03",
+      "title": "Xi Jinping pledges closer party ties with North Korea during Kim Jong-un\u2019s historic visit"
     },
     "https://www.scmp.com/news/china/military/article/3356267/china-urged-fast-track-carrier-fleet-upgrades-japan-boosts-strike-power?utm_source=rss_feed": {
       "content_hash": "9c8c00425572b6d2",
@@ -5335,6 +5365,11 @@
       "last_seen": "2026-11-27",
       "title": "Shenzhen\u2019s Apec legacy: China\u2019s shift from recognition to responsibility"
     },
+    "https://www.scmp.com/opinion/china-opinion/article/3376375/case-5-way-summit-g20-miami": {
+      "content_hash": "a6db30f4036c360c",
+      "last_seen": "2026-12-03",
+      "title": "The case for a 5-way summit at the G20 in Miami"
+    },
     "https://www.scmp.com/opinion/hong-kong-opinion/article/3369468/hong-kongs-bridge-gold-completes-chinas-yuan-ambition?utm_source=rss_feed": {
       "content_hash": "a69a6a7e7364dcc4",
       "last_seen": "2026-10-07",
@@ -5719,6 +5754,11 @@
       "content_hash": "fef817ec94de3967",
       "last_seen": "2026-12-02",
       "title": "Securing the enterprise with AI detection and response"
+    },
+    "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/": {
+      "content_hash": "dbda8ec3483d7b3c",
+      "last_seen": "2026-12-03",
+      "title": "The Download: Nvidia\u2019s chip smuggling admission and the noise hurting animals"
     },
     "https://www.therobotreport.com/2026-robotics-handbook-looks-at-humanoids/": {
       "content_hash": "af9c2d7e5c9c7d6b",
@@ -6246,5 +6286,5 @@
       "title": "Zoox unveils production-ready robotaxi for U.S. expansion"
     }
   },
-  "updated_at": "2026-12-01T20:14:26.305940+00:00"
+  "updated_at": "2026-12-02T20:14:48.710747+00:00"
 }
