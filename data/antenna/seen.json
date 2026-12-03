@@ -320,6 +320,11 @@
       "last_seen": "2026-11-16",
       "title": "SpaceX returned its Starship rocket on Saturday\u2014but there's a catch"
     },
+    "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/": {
+      "content_hash": "be32e5d39d30101b",
+      "last_seen": "2026-12-04",
+      "title": "Amazon just broke its own record for the largest launch contract in history"
+    },
     "https://arstechnica.com/tech-policy/2026/07/ai-kill-switch-act-would-let-trump-admin-order-shutdown-of-rogue-ai-systems/": {
       "content_hash": "c0a260c1516cf076",
       "last_seen": "2026-07-24",
@@ -1090,6 +1095,11 @@
       "last_seen": "2026-06-20",
       "title": "Chinese university-led mission to study asteroid Apophis during close encounter with Earth"
     },
+    "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/": {
+      "content_hash": "a0037a579e364d3c",
+      "last_seen": "2026-12-04",
+      "title": "Cimarron Selects AdaCore\u2019s SPARK Pro for AURORA Resilient Space Middleware"
+    },
     "https://spacenews.com/commercial-space-federation-welcomes-cesiumastro-as-a-new-associate-member/": {
       "content_hash": "5b27e2b8b1049fa4",
       "last_seen": "2026-11-14",
@@ -1544,6 +1554,11 @@
       "content_hash": "fa2884f8ccbd6d55",
       "last_seen": "2026-11-20",
       "title": "The sweet spot for constellation size"
+    },
+    "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/": {
+      "content_hash": "54c0d7dc0cfc666a",
+      "last_seen": "2026-12-04",
+      "title": "The threats to space and the space industry in 2027"
     },
     "https://spacenews.com/tianwen-2-makes-series-of-burns-on-approach-to-asteroid-according-to-radio-tracking/": {
       "content_hash": "974045aa28398465",
@@ -2700,6 +2715,11 @@
       "last_seen": "2026-07-31",
       "title": "Language models can't spark scientific revolutions, but world models might"
     },
+    "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/": {
+      "content_hash": "191143635e889ab8",
+      "last_seen": "2026-12-04",
+      "title": "Leading AI models are becoming increasingly difficult to monitor"
+    },
     "https://the-decoder.com/leading-mathematicians-fear-ai-is-making-their-field-dumber-and-warn-the-rest-of-us-is-next/": {
       "content_hash": "c70b3bb35e47eca8",
       "last_seen": "2026-09-13",
@@ -3149,6 +3169,11 @@
       "content_hash": "2057cd3f5b672858",
       "last_seen": "2026-06-24",
       "title": "OpenAI says new GPT-5.5-Cyber outperforms Anthropic's Mythos on cybersecurity benchmark"
+    },
+    "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/": {
+      "content_hash": "4b26ced4559ef090",
+      "last_seen": "2026-12-04",
+      "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators"
     },
     "https://the-decoder.com/openai-sets-new-behavioral-guidelines-for-ai-models-that-have-already-proven-hard-to-control/": {
       "content_hash": "a6f6282a81a16fd7",
@@ -4274,6 +4299,11 @@
       "content_hash": "d1726f3fd4fa97d2",
       "last_seen": "2026-12-03",
       "title": "Xi Jinping pledges closer party ties with North Korea during Kim Jong-un\u2019s historic visit"
+    },
+    "https://www.scmp.com/news/china/diplomacy/article/3376714/china-declares-scarborough-shoal-reefs-healthy-and-vigorous-after-marine-survey": {
+      "content_hash": "bd0dcd22b4f0e3f0",
+      "last_seen": "2026-12-04",
+      "title": "China declares Scarborough Shoal reefs \u2018healthy and vigorous\u2019 after marine survey"
     },
     "https://www.scmp.com/news/china/military/article/3356267/china-urged-fast-track-carrier-fleet-upgrades-japan-boosts-strike-power?utm_source=rss_feed": {
       "content_hash": "9c8c00425572b6d2",
@@ -5430,6 +5460,11 @@
       "last_seen": "2026-11-19",
       "title": "Xi touts China AI amid Shenzhen\u2019s tech showcase"
     },
+    "https://www.scmp.com/plus/news/china/diplomacy/article/3376735/kim-state-visit-underscores-rebound-china-north-korea-ties": {
+      "content_hash": "b9f7384d9b7171d5",
+      "last_seen": "2026-12-04",
+      "title": "Kim state visit underscores rebound in China-North Korea ties"
+    },
     "https://www.scmp.com/plus/news/china/science/article/3356331/chinas-new-battery-tech-set-turbocharge-evs-energy-storage?utm_source=rss_feed": {
       "content_hash": "05e65d5476778a2b",
       "last_seen": "2026-06-09",
@@ -5759,6 +5794,11 @@
       "content_hash": "dbda8ec3483d7b3c",
       "last_seen": "2026-12-03",
       "title": "The Download: Nvidia\u2019s chip smuggling admission and the noise hurting animals"
+    },
+    "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/": {
+      "content_hash": "d6244972baab0bcc",
+      "last_seen": "2026-12-04",
+      "title": "Building for two complementary modes of AI work"
     },
     "https://www.therobotreport.com/2026-robotics-handbook-looks-at-humanoids/": {
       "content_hash": "af9c2d7e5c9c7d6b",
@@ -6286,5 +6326,5 @@
       "title": "Zoox unveils production-ready robotaxi for U.S. expansion"
     }
   },
-  "updated_at": "2026-12-02T20:14:48.710747+00:00"
+  "updated_at": "2026-12-03T20:12:53.609386+00:00"
 }
