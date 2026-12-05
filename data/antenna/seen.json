@@ -935,6 +935,16 @@
       "last_seen": "2026-11-29",
       "title": "Live coverage: SpaceX to launch satellites for U.S. Space Force\u2019s data network"
     },
+    "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/": {
+      "content_hash": "d8d81bbc9af94ce6",
+      "last_seen": "2026-12-06",
+      "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral"
+    },
+    "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/": {
+      "content_hash": "1cd941ae74c6a080",
+      "last_seen": "2026-12-06",
+      "title": "Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO"
+    },
     "https://spacenews.com/advice-for-optimizing-the-space-industry-with-laura-crabtree/": {
       "content_hash": "1d666c87d7aa9561",
       "last_seen": "2026-10-31",
@@ -1672,7 +1682,7 @@
     },
     "https://spectrum.ieee.org/video-friday-general-purpose-robot": {
       "content_hash": "9121a1c43e99a55d",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "title": "Video Friday: The Robot You\u2019ll Want to Hug"
     },
     "https://spectrum.ieee.org/video-friday-home-cable-robot": {
@@ -2304,6 +2314,11 @@
       "content_hash": "c50a622db10b3cd2",
       "last_seen": "2026-07-12",
       "title": "China's Orca world model matches specialized robotics systems without ever seeing a single action label"
+    },
+    "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/": {
+      "content_hash": "0397c1f5e28018dd",
+      "last_seen": "2026-12-06",
+      "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models"
     },
     "https://the-decoder.com/chinese-ai-model-kimi-k3-1-pro-is-closing-in-on-anthropics-claude-opus-5-5/": {
       "content_hash": "18d3ee21861e7eff",
@@ -3374,6 +3389,11 @@
       "content_hash": "66edb5b388b1844c",
       "last_seen": "2026-09-28",
       "title": "Researchers plug GPT-6 Astra directly into a robot and let it clean up an unfamiliar kitchen"
+    },
+    "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/": {
+      "content_hash": "a87e109489d522ff",
+      "last_seen": "2026-12-06",
+      "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast"
     },
     "https://the-decoder.com/runways-solaris-is-an-ai-system-that-generates-software-interfaces-in-real-time/": {
       "content_hash": "5dc4bf639ee4a94b",
@@ -5240,6 +5260,16 @@
       "last_seen": "2026-11-22",
       "title": "China unveils space mining road map with a big move on the moon within 4 years"
     },
+    "https://www.scmp.com/news/china/science/article/3376835/chinese-captains-guide-cargo-ships-navigating-strait-hormuz": {
+      "content_hash": "cabea9ebcd96790b",
+      "last_seen": "2026-12-06",
+      "title": "A Chinese captain\u2019s guide for cargo ships navigating the Strait of Hormuz"
+    },
+    "https://www.scmp.com/news/china/science/article/3376984/chinas-tianwen-2-probe-collects-first-samples-near-earth-asteroid-2016-ho3": {
+      "content_hash": "01ba851eb4a6e626",
+      "last_seen": "2026-12-06",
+      "title": "China\u2019s Tianwen-2 probe collects first samples from near-Earth asteroid 2016 HO3"
+    },
     "https://www.scmp.com/news/hong-kong/article/3361910/black-lake-ceos-strategy-sell-ai-solutions-factories-turn-food-couriers?utm_source=rss_feed": {
       "content_hash": "78d3236efe5b8a6c",
       "last_seen": "2026-07-28",
@@ -6070,6 +6100,11 @@
       "last_seen": "2026-10-19",
       "title": "How to choose a BLDC motor for robotic arms and mobile robots"
     },
+    "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/": {
+      "content_hash": "ebc6e53022dd19e9",
+      "last_seen": "2026-12-06",
+      "title": "How to choose the right perception for mobile robots"
+    },
     "https://www.therobotreport.com/humanoid-announces-kinetiq-ascend-reinforcement-learning-approach/": {
       "content_hash": "cee7420444d8f55f",
       "last_seen": "2026-07-06",
@@ -6366,5 +6401,5 @@
       "title": "Zoox unveils production-ready robotaxi for U.S. expansion"
     }
   },
-  "updated_at": "2026-12-04T20:10:55.073541+00:00"
+  "updated_at": "2026-12-05T20:09:16.617657+00:00"
 }
