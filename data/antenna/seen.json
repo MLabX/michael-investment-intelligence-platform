@@ -820,6 +820,16 @@
       "last_seen": "2026-11-02",
       "title": "Those new service sector jobs?"
     },
+    "https://marginalrevolution.com/marginalrevolution/2026/12/lamonte-young-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=lamonte-young-rip": {
+      "content_hash": "09769d479fea223a",
+      "last_seen": "2026-12-07",
+      "title": "LaMonte Young, RIP"
+    },
+    "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-593.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-593": {
+      "content_hash": "afe051af1aa9924f",
+      "last_seen": "2026-12-07",
+      "title": "Sunday assorted links"
+    },
     "https://spaceflightnow.com/2026/06/07/live-coverage-spacex-to-launch-falcon-9-rocket-booster-on-record-breaking-35th-flight/": {
       "content_hash": "251420b1eff3d469",
       "last_seen": "2026-06-08",
@@ -941,9 +951,9 @@
       "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral"
     },
     "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/": {
-      "content_hash": "1cd941ae74c6a080",
-      "last_seen": "2026-12-06",
-      "title": "Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO"
+      "content_hash": "4e73577a14522543",
+      "last_seen": "2026-12-07",
+      "title": "SpaceX launches intelligence-gathering satellites for the NRO"
     },
     "https://spacenews.com/advice-for-optimizing-the-space-industry-with-laura-crabtree/": {
       "content_hash": "1d666c87d7aa9561",
@@ -1940,6 +1950,11 @@
       "last_seen": "2026-07-22",
       "title": "An AI system helped Pakistani judges clear massive backlogs at $38.50 return per dollar invested"
     },
+    "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/": {
+      "content_hash": "b47276e9bf60e932",
+      "last_seen": "2026-12-07",
+      "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up"
+    },
     "https://the-decoder.com/an-openai-model-hacked-a-government-site-grabbed-24-years-of-hospital-data-and-kept-it-quiet/": {
       "content_hash": "e3f9f5bef0fbf1ba",
       "last_seen": "2026-10-18",
@@ -2317,7 +2332,7 @@
     },
     "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/": {
       "content_hash": "0397c1f5e28018dd",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models"
     },
     "https://the-decoder.com/chinese-ai-model-kimi-k3-1-pro-is-closing-in-on-anthropics-claude-opus-5-5/": {
@@ -5265,6 +5280,11 @@
       "last_seen": "2026-12-06",
       "title": "A Chinese captain\u2019s guide for cargo ships navigating the Strait of Hormuz"
     },
+    "https://www.scmp.com/news/china/science/article/3376838/huge-new-tungsten-belt-could-double-chinas-reserves-vital-ai-chips-and-weapons": {
+      "content_hash": "8ab9f0d5b64178a8",
+      "last_seen": "2026-12-07",
+      "title": "Huge new tungsten belt could double China\u2019s reserves vital to AI chips and weapons"
+    },
     "https://www.scmp.com/news/china/science/article/3376984/chinas-tianwen-2-probe-collects-first-samples-near-earth-asteroid-2016-ho3": {
       "content_hash": "01ba851eb4a6e626",
       "last_seen": "2026-12-06",
@@ -5459,6 +5479,11 @@
       "content_hash": "a6db30f4036c360c",
       "last_seen": "2026-12-03",
       "title": "The case for a 5-way summit at the G20 in Miami"
+    },
+    "https://www.scmp.com/opinion/china-opinion/article/3376775/china-has-little-lose-and-much-gain-if-it-connects-kim-and-trump": {
+      "content_hash": "7f814265744191a7",
+      "last_seen": "2026-12-07",
+      "title": "China has little to lose and much to gain if it connects Kim and Trump"
     },
     "https://www.scmp.com/opinion/hong-kong-opinion/article/3369468/hong-kongs-bridge-gold-completes-chinas-yuan-ambition?utm_source=rss_feed": {
       "content_hash": "a69a6a7e7364dcc4",
@@ -5659,6 +5684,11 @@
       "content_hash": "86d02c7054a0f4ae",
       "last_seen": "2026-11-30",
       "title": "Farmers\u2019 Markets for the Masses: The Key to China\u2019s Vibrant Local Food Culture"
+    },
+    "https://www.sixthtone.com/news/1019345/guerrilla urbanism: the \u2018bolt-pulling brothers\u2019 tackling china\u2019s sidewalk safety": {
+      "content_hash": "dd2efb108ee18cfe",
+      "last_seen": "2026-12-07",
+      "title": "Guerrilla Urbanism: The \u2018Bolt-Pulling Brothers\u2019 Tackling China\u2019s Sidewalk Safety"
     },
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/": {
       "content_hash": "d47907333eec59fe",
@@ -6401,5 +6431,5 @@
       "title": "Zoox unveils production-ready robotaxi for U.S. expansion"
     }
   },
-  "updated_at": "2026-12-05T20:09:16.617657+00:00"
+  "updated_at": "2026-12-06T20:09:39.810927+00:00"
 }
