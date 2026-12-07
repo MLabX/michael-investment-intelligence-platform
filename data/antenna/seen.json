@@ -660,6 +660,16 @@
       "last_seen": "2026-12-05",
       "title": "Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights"
     },
+    "https://arxiv.org/abs/2612.07289": {
+      "content_hash": "29cf56cf13c26367",
+      "last_seen": "2026-12-08",
+      "title": "Reanalysis-trainedpost-processing of AIweatherforecasts for heavy-rainfall warning incentral Viet Nam: validity horizon and hybrid strategies"
+    },
+    "https://arxiv.org/abs/2612.07614": {
+      "content_hash": "e2354df0dbf9c14f",
+      "last_seen": "2026-12-08",
+      "title": "Simple Training Data Modifications Improve AI Backdoor Persistence"
+    },
     "https://content.knowledgehub.wiley.com/hiphi-a-large-scale-benchmark-for-high-precision-human-motion-and-object-interaction/": {
       "content_hash": "64d4dbc6dfd5ba4c",
       "last_seen": "2026-10-08",
@@ -954,6 +964,11 @@
       "content_hash": "4e73577a14522543",
       "last_seen": "2026-12-07",
       "title": "SpaceX launches intelligence-gathering satellites for the NRO"
+    },
+    "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/": {
+      "content_hash": "9411c23238d8303b",
+      "last_seen": "2026-12-08",
+      "title": "Live coverage: SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat"
     },
     "https://spacenews.com/advice-for-optimizing-the-space-industry-with-laura-crabtree/": {
       "content_hash": "1d666c87d7aa9561",
@@ -2229,6 +2244,11 @@
       "content_hash": "3fab22de402cd098",
       "last_seen": "2026-08-27",
       "title": "Bill Gates warns AI is more dangerous than the tech industry will admit"
+    },
+    "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/": {
+      "content_hash": "37984e03467d56e9",
+      "last_seen": "2026-12-08",
+      "title": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check"
     },
     "https://the-decoder.com/bytedance-argues-most-ai-training-phases-are-unnecessary-and-backs-it-up-with-a-competitive-open-model/": {
       "content_hash": "dce3c7b55fdc5623",
@@ -3665,6 +3685,11 @@
       "last_seen": "2026-09-03",
       "title": "US Department of Justice backs fair use for AI training in landmark copyright case"
     },
+    "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/": {
+      "content_hash": "9f93ef74ff23b92b",
+      "last_seen": "2026-12-08",
+      "title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption"
+    },
     "https://the-decoder.com/us-military-adds-chatgpt-and-grok-to-ai-platform-genai-mil/": {
       "content_hash": "cdb30f57af9a2b69",
       "last_seen": "2026-09-03",
@@ -4369,6 +4394,11 @@
       "content_hash": "bd0dcd22b4f0e3f0",
       "last_seen": "2026-12-04",
       "title": "China declares Scarborough Shoal reefs \u2018healthy and vigorous\u2019 after marine survey"
+    },
+    "https://www.scmp.com/news/china/diplomacy/article/3377183/china-and-germany-find-common-ground-european-security-talks-beijing": {
+      "content_hash": "8594787138bacb98",
+      "last_seen": "2026-12-08",
+      "title": "China and Germany find common ground on European security in Beijing talks"
     },
     "https://www.scmp.com/news/china/military/article/3356267/china-urged-fast-track-carrier-fleet-upgrades-japan-boosts-strike-power?utm_source=rss_feed": {
       "content_hash": "9c8c00425572b6d2",
@@ -5900,6 +5930,16 @@
       "last_seen": "2026-12-05",
       "title": "The Download: Air-breathing satellites and AI\u2019s drug industry takeover"
     },
+    "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/": {
+      "content_hash": "22faf8defe7b4339",
+      "last_seen": "2026-12-08",
+      "title": "OpenAI\u2019s chief scientist: \u201cWe must establish a stopping point\u201d"
+    },
+    "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/": {
+      "content_hash": "f015a851985703bf",
+      "last_seen": "2026-12-08",
+      "title": "The Download: OpenAI\u2019s chief scientist has an AI slowdown plan"
+    },
     "https://www.therobotreport.com/2026-robotics-handbook-looks-at-humanoids/": {
       "content_hash": "af9c2d7e5c9c7d6b",
       "last_seen": "2026-10-30",
@@ -6431,5 +6471,5 @@
       "title": "Zoox unveils production-ready robotaxi for U.S. expansion"
     }
   },
-  "updated_at": "2026-12-06T20:09:39.810927+00:00"
+  "updated_at": "2026-12-07T20:09:48.953237+00:00"
 }
