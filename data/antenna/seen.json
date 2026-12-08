@@ -130,6 +130,11 @@
       "last_seen": "2026-11-12",
       "title": "Taiwan\u2019s chipmaking giant TSMC to invest $1B in Anthropic, OpenAI"
     },
+    "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/": {
+      "content_hash": "d816e60ed1cbd3e5",
+      "last_seen": "2026-12-09",
+      "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers"
+    },
     "https://arstechnica.com/gadgets/2026/06/ibm-claims-worlds-first-sub-1-nanometer-chip-technology/": {
       "content_hash": "30cea5b90929faa1",
       "last_seen": "2026-06-26",
@@ -1155,6 +1160,11 @@
       "last_seen": "2026-11-14",
       "title": "Commercial Space Federation Welcomes CesiumAstro as a New Associate Member"
     },
+    "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/": {
+      "content_hash": "0b44c955ef8b2f47",
+      "last_seen": "2026-12-09",
+      "title": "Craft Prospect builds the foundations of Smart, Secure, Space"
+    },
     "https://spacenews.com/darpa-to-explore-ways-to-rapidly-rebuild-satellite-networks-if-attacked/": {
       "content_hash": "cb58fb6b0e2d5116",
       "last_seen": "2026-06-16",
@@ -1880,6 +1890,11 @@
       "last_seen": "2026-08-31",
       "title": "AI sentiment is turning sour as employee reviews reveal growing frustration across the workforce"
     },
+    "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/": {
+      "content_hash": "5e93b7edbdfac19d",
+      "last_seen": "2026-12-09",
+      "title": "AI systems raise more money and collect more signatures than seasoned pros"
+    },
     "https://the-decoder.com/ais-energy-appetite-drives-nvidia-and-amazon-to-pour-billions-into-massive-power-infrastructure/": {
       "content_hash": "039bd77e63525d4d",
       "last_seen": "2026-08-10",
@@ -2139,6 +2154,11 @@
       "content_hash": "d73a64c665ddae3d",
       "last_seen": "2026-10-23",
       "title": "Anthropic takes on Grok Bot, Meta's Muse, and OpenAI's Dots with its always-on agent \"Claude Duet\""
+    },
+    "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/": {
+      "content_hash": "23d7360b10345e9b",
+      "last_seen": "2026-12-09",
+      "title": "Anthropic tells companies to check whether simple code will do before building an AI agent"
     },
     "https://the-decoder.com/anthropic-wants-to-do-for-physical-hardware-what-its-model-context-protocol-did-for-software/": {
       "content_hash": "9476071b6baf781c",
@@ -4400,6 +4420,11 @@
       "last_seen": "2026-12-08",
       "title": "China and Germany find common ground on European security in Beijing talks"
     },
+    "https://www.scmp.com/news/china/diplomacy/article/3377321/china-urges-poland-help-bridge-divide-eu-era-global-uncertainty": {
+      "content_hash": "3cce153f43981d68",
+      "last_seen": "2026-12-09",
+      "title": "China urges Poland to help bridge divide with EU in era of global uncertainty"
+    },
     "https://www.scmp.com/news/china/military/article/3356267/china-urged-fast-track-carrier-fleet-upgrades-japan-boosts-strike-power?utm_source=rss_feed": {
       "content_hash": "9c8c00425572b6d2",
       "last_seen": "2026-06-08",
@@ -4829,6 +4854,11 @@
       "content_hash": "368cddc05aa22eef",
       "last_seen": "2026-11-30",
       "title": "Foreigners in Shenzhen: the outsiders inside China\u2019s hyper-modern city"
+    },
+    "https://www.scmp.com/news/china/politics/article/3377262/how-chinese-vice-premier-zhang-guoqings-dual-shanghai-role-buys-beijing-time-2027": {
+      "content_hash": "c7e5c92842cbbf6c",
+      "last_seen": "2026-12-09",
+      "title": "How Chinese Vice-Premier Zhang Guoqing\u2019s dual Shanghai role buys Beijing time before 2027"
     },
     "https://www.scmp.com/news/china/science/article/3356321/china-begins-large-scale-delivery-gallium-chips-space-ground-6g-network?utm_source=rss_feed": {
       "content_hash": "5e112270454ea097",
@@ -5940,6 +5970,11 @@
       "last_seen": "2026-12-08",
       "title": "The Download: OpenAI\u2019s chief scientist has an AI slowdown plan"
     },
+    "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/": {
+      "content_hash": "71756bcdb6e6882f",
+      "last_seen": "2026-12-09",
+      "title": "The creator of Pok\u00e9mon Go has built an AI model that mirrors the real world"
+    },
     "https://www.therobotreport.com/2026-robotics-handbook-looks-at-humanoids/": {
       "content_hash": "af9c2d7e5c9c7d6b",
       "last_seen": "2026-10-30",
@@ -6034,6 +6069,11 @@
       "content_hash": "10c451bc572606c9",
       "last_seen": "2026-10-10",
       "title": "Boston Dynamics gives more insight into its redesigned humanoid hand"
+    },
+    "https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/": {
+      "content_hash": "0c405a5588a78c73",
+      "last_seen": "2026-12-09",
+      "title": "Burro\u2019s mobile robots finding new fields of work"
     },
     "https://www.therobotreport.com/calling-all-robotics-startups-apply-now-2026-robotics-startup-radar/": {
       "content_hash": "23f911d84a42eea7",
@@ -6471,5 +6511,5 @@
       "title": "Zoox unveils production-ready robotaxi for U.S. expansion"
     }
   },
-  "updated_at": "2026-12-07T20:09:48.953237+00:00"
+  "updated_at": "2026-12-08T20:10:38.372818+00:00"
 }
