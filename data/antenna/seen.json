@@ -390,6 +390,11 @@
       "last_seen": "2026-10-04",
       "title": "US arrests tech CEO accused of smuggling $300M in Nvidia chips into China"
     },
+    "https://arxiv.org/abs/2506.00073": {
+      "content_hash": "da3d080d8c043bde",
+      "last_seen": "2026-12-10",
+      "title": "The Automated but Risky Game: Modeling and Benchmarking LLM-Based Agent-to-Agent Negotiations and Transactions in Consumer Markets"
+    },
     "https://arxiv.org/abs/2609.38652": {
       "content_hash": "4ac6a998baceb287",
       "last_seen": "2026-10-02",
@@ -674,6 +679,11 @@
       "content_hash": "e2354df0dbf9c14f",
       "last_seen": "2026-12-08",
       "title": "Simple Training Data Modifications Improve AI Backdoor Persistence"
+    },
+    "https://arxiv.org/abs/2612.11826": {
+      "content_hash": "9d490af412f9a28a",
+      "last_seen": "2026-12-10",
+      "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails"
     },
     "https://content.knowledgehub.wiley.com/hiphi-a-large-scale-benchmark-for-high-precision-human-motion-and-object-interaction/": {
       "content_hash": "64d4dbc6dfd5ba4c",
@@ -1209,6 +1219,11 @@
       "content_hash": "8535bdd3ad20fe68",
       "last_seen": "2026-06-09",
       "title": "FCC lets Amazon Leo miss deployment deadline with temporary spectrum penalty"
+    },
+    "https://spacenews.com/finding-the-gaps-in-space-situational-awareness/": {
+      "content_hash": "8c012fe3cd09f0dd",
+      "last_seen": "2026-12-10",
+      "title": "Finding the gaps in space situational awareness"
     },
     "https://spacenews.com/firefly-aerospace-to-fly-zeno-power-radioisotope-heating-unit-on-lunar-lander-mission/": {
       "content_hash": "4e0e2af4924c259f",
@@ -2570,6 +2585,11 @@
       "last_seen": "2026-09-28",
       "title": "Goldman Sachs expects Big Tech to spend $1.2 trillion on AI infrastructure by 2027, dwarfing Wall Street estimates"
     },
+    "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/": {
+      "content_hash": "baa7e42a3d6650c4",
+      "last_seen": "2026-12-10",
+      "title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates"
+    },
     "https://the-decoder.com/google-clouds-open-knowledge-format-turns-scattered-docs-into-markdown-files-for-ai-agents/": {
       "content_hash": "45abc5971887203c",
       "last_seen": "2026-06-15",
@@ -3250,6 +3270,11 @@
       "last_seen": "2026-10-02",
       "title": "OpenAI says it stopped a campaign to steal its models' reasoning, but the trick still worked on Azure"
     },
+    "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/": {
+      "content_hash": "a632c64fca383b7b",
+      "last_seen": "2026-12-10",
+      "title": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\""
+    },
     "https://the-decoder.com/openai-says-its-models-delivered-a-years-worth-of-chip-optimization-on-top-of-amds-own-engineering/": {
       "content_hash": "2add983e48fec85e",
       "last_seen": "2026-11-19",
@@ -3854,6 +3879,11 @@
       "content_hash": "e75a6f9c4685b251",
       "last_seen": "2026-11-24",
       "title": "Mexico and China agree to create working group to boost trade"
+    },
+    "https://www.scmp.com/news/china/article/3377483/eu-leaders-aim-meet-chinas-xi-jinping-g20-miami": {
+      "content_hash": "073ce0173b06c43f",
+      "last_seen": "2026-12-10",
+      "title": "EU leaders aim to meet China\u2019s Xi Jinping at G20 in Miami"
     },
     "https://www.scmp.com/news/china/diplomacy/article/3356242/beijing-sends-largest-patrol-ship-east-taiwan-after-japan-philippine-boundary-talks?utm_source=rss_feed": {
       "content_hash": "3aae9f42bef140b7",
@@ -5975,6 +6005,16 @@
       "last_seen": "2026-12-09",
       "title": "The creator of Pok\u00e9mon Go has built an AI model that mirrors the real world"
     },
+    "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/": {
+      "content_hash": "0f4d4516d09cf3c9",
+      "last_seen": "2026-12-10",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it\u2019s on track"
+    },
+    "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/": {
+      "content_hash": "6f739db44436b58e",
+      "last_seen": "2026-12-10",
+      "title": "The Download: AI maps the world, and reverse game theory"
+    },
     "https://www.therobotreport.com/2026-robotics-handbook-looks-at-humanoids/": {
       "content_hash": "af9c2d7e5c9c7d6b",
       "last_seen": "2026-10-30",
@@ -6511,5 +6551,5 @@
       "title": "Zoox unveils production-ready robotaxi for U.S. expansion"
     }
   },
-  "updated_at": "2026-12-08T20:10:38.372818+00:00"
+  "updated_at": "2026-12-09T20:11:27.758496+00:00"
 }
