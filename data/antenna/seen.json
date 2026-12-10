@@ -685,6 +685,16 @@
       "last_seen": "2026-12-10",
       "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails"
     },
+    "https://arxiv.org/abs/2612.13901": {
+      "content_hash": "e7730003f475df19",
+      "last_seen": "2026-12-11",
+      "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum"
+    },
+    "https://arxiv.org/abs/2612.14219": {
+      "content_hash": "c46c98336eb0db9b",
+      "last_seen": "2026-12-11",
+      "title": "TMerge: Serializable Execution for Concurrent AI Agents at Parallel Speed"
+    },
     "https://content.knowledgehub.wiley.com/hiphi-a-large-scale-benchmark-for-high-precision-human-motion-and-object-interaction/": {
       "content_hash": "64d4dbc6dfd5ba4c",
       "last_seen": "2026-10-08",
@@ -984,6 +994,11 @@
       "content_hash": "9411c23238d8303b",
       "last_seen": "2026-12-08",
       "title": "Live coverage: SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat"
+    },
+    "https://spacenews.com/a-new-test-for-space-force-acquisition/": {
+      "content_hash": "8d0878c7cd30c319",
+      "last_seen": "2026-12-11",
+      "title": "A new test for Space Force acquisition"
     },
     "https://spacenews.com/advice-for-optimizing-the-space-industry-with-laura-crabtree/": {
       "content_hash": "1d666c87d7aa9561",
@@ -2210,6 +2225,11 @@
       "last_seen": "2026-08-12",
       "title": "Anthropic's planned mega-IPO faces investor skepticism over Chinese rivals and political headwinds"
     },
+    "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/": {
+      "content_hash": "63a771487115dd26",
+      "last_seen": "2026-12-11",
+      "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started"
+    },
     "https://the-decoder.com/apparently-openai-isnt-trying-to-build-magic-intelligence-in-the-sky-anymore/": {
       "content_hash": "236cd2d5805bf295",
       "last_seen": "2026-10-05",
@@ -2764,6 +2784,11 @@
       "content_hash": "b9e8c332bdfc23c5",
       "last_seen": "2026-06-28",
       "title": "Half of Claude users say AI can already handle half their work according to Anthropic survey"
+    },
+    "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/": {
+      "content_hash": "951139e1bfd95aff",
+      "last_seen": "2026-12-11",
+      "title": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model"
     },
     "https://the-decoder.com/how-hackers-used-claude-for-missiles-drone-swarms-and-surveillance-while-chinese-labs-mined-it-for-training-data/": {
       "content_hash": "ab5e6f0ac3b3b4d4",
@@ -5455,6 +5480,11 @@
       "last_seen": "2026-11-17",
       "title": "Trump floats Kim meeting in China, says he\u2019ll discuss Ukraine with Xi and Putin"
     },
+    "https://www.scmp.com/news/us/article/3377645/china-could-back-us-north-korea-talks-counter-russian-influence-says-victor-cha": {
+      "content_hash": "e72b4ac5c75d6da8",
+      "last_seen": "2026-12-11",
+      "title": "China could back US-North Korea talks to counter Russian influence, says Victor Cha"
+    },
     "https://www.scmp.com/news/us/diplomacy/article/3358399/us-superhero-china-supervillain-global-ai-contest-american-officials-warn?utm_source=rss_feed": {
       "content_hash": "f56378d6a3fd6958",
       "last_seen": "2026-06-26",
@@ -5484,6 +5514,11 @@
       "content_hash": "d9d16461b2a6dfd7",
       "last_seen": "2026-11-07",
       "title": "US, China trade chiefs hold call ahead of Trump-Xi summit in Shenzhen"
+    },
+    "https://www.scmp.com/news/us/economy-trade-business/article/3377639/trump-says-us-will-extend-china-trade-truce-ahead-g20-meeting-xi-miami": {
+      "content_hash": "56eb1621a5b478a9",
+      "last_seen": "2026-12-11",
+      "title": "Trump says US will extend China trade truce ahead of G20 meeting with Xi in Miami"
     },
     "https://www.scmp.com/news/us/politics/article/3361647/pentagon-expands-blacklist-include-chinas-top-civilian-universities?utm_source=rss_feed": {
       "content_hash": "a11368feee69924c",
@@ -6014,6 +6049,11 @@
       "content_hash": "6f739db44436b58e",
       "last_seen": "2026-12-10",
       "title": "The Download: AI maps the world, and reverse game theory"
+    },
+    "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/": {
+      "content_hash": "b7b170418f4fcbaf",
+      "last_seen": "2026-12-11",
+      "title": "The Download: An AI doomsday forecast and the end of gas stations"
     },
     "https://www.therobotreport.com/2026-robotics-handbook-looks-at-humanoids/": {
       "content_hash": "af9c2d7e5c9c7d6b",
@@ -6551,5 +6591,5 @@
       "title": "Zoox unveils production-ready robotaxi for U.S. expansion"
     }
   },
-  "updated_at": "2026-12-09T20:11:27.758496+00:00"
+  "updated_at": "2026-12-10T20:10:48.916611+00:00"
 }
