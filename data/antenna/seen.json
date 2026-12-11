@@ -695,6 +695,16 @@
       "last_seen": "2026-12-11",
       "title": "TMerge: Serializable Execution for Concurrent AI Agents at Parallel Speed"
     },
+    "https://arxiv.org/abs/2612.15908": {
+      "content_hash": "af5aec65f6361a58",
+      "last_seen": "2026-12-12",
+      "title": "Can Weight-Space Programming Misalign LLMs?"
+    },
+    "https://arxiv.org/abs/2612.16993": {
+      "content_hash": "9a1a2d8da8002edc",
+      "last_seen": "2026-12-12",
+      "title": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM"
+    },
     "https://content.knowledgehub.wiley.com/hiphi-a-large-scale-benchmark-for-high-precision-human-motion-and-object-interaction/": {
       "content_hash": "64d4dbc6dfd5ba4c",
       "last_seen": "2026-10-08",
@@ -719,6 +729,11 @@
       "content_hash": "1f68d95e9517f861",
       "last_seen": "2026-11-05",
       "title": "How Market Position Shapes Credit Card Interest Rates"
+    },
+    "https://libertystreeteconomics.newyorkfed.org/2026/12/the-new-york-fed-dsge-model-forecast-december-2026/": {
+      "content_hash": "a64deb2bd81a61ff",
+      "last_seen": "2026-12-12",
+      "title": "The New York Fed DSGE Model Forecast\u2014 December 2026"
     },
     "https://marginalrevolution.com/marginalrevolution/2026/06/aaron-levie-on-current-implicit-ai-regulation.html?utm_source=rss&utm_medium=rss&utm_campaign=aaron-levie-on-current-implicit-ai-regulation": {
       "content_hash": "dcf9c2818477825b",
@@ -2110,6 +2125,11 @@
       "last_seen": "2026-08-22",
       "title": "Anthropic puts its most powerful model Claude Mythos 5 to work for cyber defense"
     },
+    "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/": {
+      "content_hash": "825be1a8156b3b24",
+      "last_seen": "2026-12-12",
+      "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold"
+    },
     "https://the-decoder.com/anthropic-ramps-up-claude-infrastructure-with-35-billion-lambda-deal/": {
       "content_hash": "315c991431caf9d2",
       "last_seen": "2026-09-04",
@@ -3375,6 +3395,11 @@
       "last_seen": "2026-08-26",
       "title": "OpenAI's first custom chip \"Jalape\u00f1o\" reportedly beats Nvidia's Blackwell and Rubin in inference benchmarks"
     },
+    "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/": {
+      "content_hash": "be129d693b6b64d1",
+      "last_seen": "2026-12-12",
+      "title": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load"
+    },
     "https://the-decoder.com/openais-gpt-5-6-rollout-now-requires-us-government-approval-on-a-customer-by-customer-basis/": {
       "content_hash": "a3bc245861c45293",
       "last_seen": "2026-06-27",
@@ -4480,6 +4505,11 @@
       "last_seen": "2026-12-09",
       "title": "China urges Poland to help bridge divide with EU in era of global uncertainty"
     },
+    "https://www.scmp.com/news/china/diplomacy/article/3377716/china-confirms-xi-jinping-will-travel-miami-g20-summit-latest-donald-trump-meeting": {
+      "content_hash": "4504cae33746c825",
+      "last_seen": "2026-12-12",
+      "title": "Chinese leader Xi Jinping to set out stance on economic growth at Miami G20 summit"
+    },
     "https://www.scmp.com/news/china/military/article/3356267/china-urged-fast-track-carrier-fleet-upgrades-japan-boosts-strike-power?utm_source=rss_feed": {
       "content_hash": "9c8c00425572b6d2",
       "last_seen": "2026-06-08",
@@ -5485,6 +5515,11 @@
       "last_seen": "2026-12-11",
       "title": "China could back US-North Korea talks to counter Russian influence, says Victor Cha"
     },
+    "https://www.scmp.com/news/us/article/3377808/us-voters-want-engagement-beijing-not-war-over-taiwan-new-poll-finds": {
+      "content_hash": "271c7c8360ae37c9",
+      "last_seen": "2026-12-12",
+      "title": "US voters want engagement with Beijing, not a war over Taiwan, new poll finds"
+    },
     "https://www.scmp.com/news/us/diplomacy/article/3358399/us-superhero-china-supervillain-global-ai-contest-american-officials-warn?utm_source=rss_feed": {
       "content_hash": "f56378d6a3fd6958",
       "last_seen": "2026-06-26",
@@ -6055,6 +6090,11 @@
       "last_seen": "2026-12-11",
       "title": "The Download: An AI doomsday forecast and the end of gas stations"
     },
+    "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/": {
+      "content_hash": "181a1ee08308ba2e",
+      "last_seen": "2026-12-12",
+      "title": "The Download: AI\u2019s IVF gamble and Nvidia\u2019s anti-smuggling plan"
+    },
     "https://www.therobotreport.com/2026-robotics-handbook-looks-at-humanoids/": {
       "content_hash": "af9c2d7e5c9c7d6b",
       "last_seen": "2026-10-30",
@@ -6591,5 +6631,5 @@
       "title": "Zoox unveils production-ready robotaxi for U.S. expansion"
     }
   },
-  "updated_at": "2026-12-10T20:10:48.916611+00:00"
+  "updated_at": "2026-12-11T20:12:06.669441+00:00"
 }
