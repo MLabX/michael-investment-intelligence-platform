@@ -330,6 +330,11 @@
       "last_seen": "2026-12-04",
       "title": "Amazon just broke its own record for the largest launch contract in history"
     },
+    "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/": {
+      "content_hash": "d26cc212e6f24751",
+      "last_seen": "2026-12-13",
+      "title": "For sale: Custom space program, ready to launch"
+    },
     "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/": {
       "content_hash": "e01f4c47772b0b82",
       "last_seen": "2026-12-05",
@@ -874,6 +879,11 @@
       "content_hash": "09769d479fea223a",
       "last_seen": "2026-12-07",
       "title": "LaMonte Young, RIP"
+    },
+    "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-590.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-590": {
+      "content_hash": "d797906b1965750b",
+      "last_seen": "2026-12-13",
+      "title": "Saturday assorted links"
     },
     "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-593.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-593": {
       "content_hash": "afe051af1aa9924f",
@@ -1725,6 +1735,11 @@
       "last_seen": "2026-07-14",
       "title": "Voyager completes acquisition of Astrobotic"
     },
+    "https://spacenews.com/what-comes-next-for-the-space-development-agency/": {
+      "content_hash": "faf5f7cf11a92f90",
+      "last_seen": "2026-12-13",
+      "title": "What comes next for the Space Development Agency"
+    },
     "https://spacenews.com/what-role-does-industry-play-in-europes-space-sovereignty-push/": {
       "content_hash": "122961d1c9d9d629",
       "last_seen": "2026-11-13",
@@ -2319,6 +2334,11 @@
       "content_hash": "3fab22de402cd098",
       "last_seen": "2026-08-27",
       "title": "Bill Gates warns AI is more dangerous than the tech industry will admit"
+    },
+    "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/": {
+      "content_hash": "75be107e07dfcdae",
+      "last_seen": "2026-12-13",
+      "title": "Britain's AI safety watchdog laid out its first playbook for frontier models"
     },
     "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/": {
       "content_hash": "37984e03467d56e9",
@@ -3159,6 +3179,11 @@
       "content_hash": "439dec9b93f832bb",
       "last_seen": "2026-07-23",
       "title": "OpenAI claims responsibility for the Hugging Face hack after its own models escaped a test sandbox"
+    },
+    "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/": {
+      "content_hash": "3fb8f560696c6ad5",
+      "last_seen": "2026-12-13",
+      "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts"
     },
     "https://the-decoder.com/openai-dissolved-the-team-built-to-catch-catastrophic-ai-risks-reassigning-its-work-to-other-groups/": {
       "content_hash": "c5da554e873949ba",
@@ -4510,6 +4535,11 @@
       "last_seen": "2026-12-12",
       "title": "Chinese leader Xi Jinping to set out stance on economic growth at Miami G20 summit"
     },
+    "https://www.scmp.com/news/china/diplomacy/article/3377832/china-and-britain-hold-diplomatic-and-military-talks-ties-thaw-ahead-g20": {
+      "content_hash": "f28030ec8b8393a4",
+      "last_seen": "2026-12-13",
+      "title": "China and Britain hold diplomatic and military talks as ties thaw ahead of G20"
+    },
     "https://www.scmp.com/news/china/military/article/3356267/china-urged-fast-track-carrier-fleet-upgrades-japan-boosts-strike-power?utm_source=rss_feed": {
       "content_hash": "9c8c00425572b6d2",
       "last_seen": "2026-06-08",
@@ -5544,6 +5574,11 @@
       "content_hash": "43412fe65508cdc7",
       "last_seen": "2026-09-30",
       "title": "\u2018Important and consequential\u2019: Nvidia\u2019s Jensen Huang on US-China AI race, risk management"
+    },
+    "https://www.scmp.com/news/us/diplomacy/article/3377852/no-announcements-expected-trump-xi-miami-meeting-g20-white-house-says": {
+      "content_hash": "ab33e66ce4c9b685",
+      "last_seen": "2026-12-13",
+      "title": "Trump to host Xi for dinner at Miami G20 but no major announcements expected: White House"
     },
     "https://www.scmp.com/news/us/economy-trade-business/article/3373616/us-china-trade-chiefs-hold-call-ahead-trump-xi-summit-shenzhen": {
       "content_hash": "d9d16461b2a6dfd7",
@@ -6595,6 +6630,11 @@
       "last_seen": "2026-11-20",
       "title": "What industrial drone deployments reveal about real-world autonomy challenges"
     },
+    "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/": {
+      "content_hash": "058f9a40dd681584",
+      "last_seen": "2026-12-13",
+      "title": "Why cataract surgery is an eye-opening challenge for robots"
+    },
     "https://www.therobotreport.com/why-dexterity-is-physical-ai-real-bottleneck/": {
       "content_hash": "1cf1fb1c1f53bccb",
       "last_seen": "2026-10-11",
@@ -6631,5 +6671,5 @@
       "title": "Zoox unveils production-ready robotaxi for U.S. expansion"
     }
   },
-  "updated_at": "2026-12-11T20:12:06.669441+00:00"
+  "updated_at": "2026-12-12T20:10:45.823097+00:00"
 }
