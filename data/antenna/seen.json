@@ -875,6 +875,11 @@
       "last_seen": "2026-11-02",
       "title": "Those new service sector jobs?"
     },
+    "https://marginalrevolution.com/marginalrevolution/2026/12/dealing-with-robots-and-existential-risk-from-the-comments.html?utm_source=rss&utm_medium=rss&utm_campaign=dealing-with-robots-and-existential-risk-from-the-comments": {
+      "content_hash": "0b2d94989dac536c",
+      "last_seen": "2026-12-14",
+      "title": "Dealing with robots and existential risk (from the comments)"
+    },
     "https://marginalrevolution.com/marginalrevolution/2026/12/lamonte-young-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=lamonte-young-rip": {
       "content_hash": "09769d479fea223a",
       "last_seen": "2026-12-07",
@@ -888,6 +893,11 @@
     "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-593.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-593": {
       "content_hash": "afe051af1aa9924f",
       "last_seen": "2026-12-07",
+      "title": "Sunday assorted links"
+    },
+    "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-594.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-594": {
+      "content_hash": "b28c9954d4672b4e",
+      "last_seen": "2026-12-14",
       "title": "Sunday assorted links"
     },
     "https://spaceflightnow.com/2026/06/07/live-coverage-spacex-to-launch-falcon-9-rocket-booster-on-record-breaking-35th-flight/": {
@@ -1019,6 +1029,11 @@
       "content_hash": "9411c23238d8303b",
       "last_seen": "2026-12-08",
       "title": "Live coverage: SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat"
+    },
+    "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/": {
+      "content_hash": "c48f7b4b4e28a6db",
+      "last_seen": "2026-12-14",
+      "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy"
     },
     "https://spacenews.com/a-new-test-for-space-force-acquisition/": {
       "content_hash": "8d0878c7cd30c319",
@@ -2337,7 +2352,7 @@
     },
     "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/": {
       "content_hash": "75be107e07dfcdae",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "title": "Britain's AI safety watchdog laid out its first playbook for frontier models"
     },
     "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/": {
@@ -3104,6 +3119,11 @@
       "content_hash": "16a0e7b001fad8cc",
       "last_seen": "2026-11-11",
       "title": "Nvidia's model GR00T 2 watches humans on video, then imagines itself as the robot"
+    },
+    "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/": {
+      "content_hash": "a816712409ebd9c2",
+      "last_seen": "2026-12-14",
+      "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch"
     },
     "https://the-decoder.com/nvidias-nemotron-3-5-super-vl-is-an-open-model-built-to-run-enterprise-ai-agents-nonstop/": {
       "content_hash": "66e412db77c738ec",
@@ -5550,6 +5570,16 @@
       "last_seen": "2026-12-12",
       "title": "US voters want engagement with Beijing, not a war over Taiwan, new poll finds"
     },
+    "https://www.scmp.com/news/us/article/3377869/xi-leaves-miami-g20-summit-while-trump-says-putin-will-join-zoom": {
+      "content_hash": "24a6c8f95c496a27",
+      "last_seen": "2026-12-14",
+      "title": "Xi leaves for Miami G20 summit, while Trump says Putin will join via Zoom"
+    },
+    "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage": {
+      "content_hash": "6e363a0b2c8990ae",
+      "last_seen": "2026-12-14",
+      "title": "Xi Jinping lands in Miami for G20 as fourth Trump meeting takes centre stage"
+    },
     "https://www.scmp.com/news/us/diplomacy/article/3358399/us-superhero-china-supervillain-global-ai-contest-american-officials-warn?utm_source=rss_feed": {
       "content_hash": "f56378d6a3fd6958",
       "last_seen": "2026-06-26",
@@ -5884,6 +5914,11 @@
       "content_hash": "dd2efb108ee18cfe",
       "last_seen": "2026-12-07",
       "title": "Guerrilla Urbanism: The \u2018Bolt-Pulling Brothers\u2019 Tackling China\u2019s Sidewalk Safety"
+    },
+    "https://www.sixthtone.com/news/1019377/china is falling for a sport you can play with a frying pan": {
+      "content_hash": "07581ce39ddf3b53",
+      "last_seen": "2026-12-14",
+      "title": "China Is Falling for a Sport You Can Play With a Frying Pan"
     },
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/": {
       "content_hash": "d47907333eec59fe",
@@ -6671,5 +6706,5 @@
       "title": "Zoox unveils production-ready robotaxi for U.S. expansion"
     }
   },
-  "updated_at": "2026-12-12T20:10:45.823097+00:00"
+  "updated_at": "2026-12-13T20:11:57.848735+00:00"
 }
