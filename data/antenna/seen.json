@@ -340,6 +340,11 @@
       "last_seen": "2026-12-05",
       "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity"
     },
+    "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/": {
+      "content_hash": "e54500c2470e94e1",
+      "last_seen": "2026-12-15",
+      "title": "The Soviet space program was born there\u2014now it's part of NASA's new Moon program"
+    },
     "https://arstechnica.com/tech-policy/2026/07/ai-kill-switch-act-would-let-trump-admin-order-shutdown-of-rogue-ai-systems/": {
       "content_hash": "c0a260c1516cf076",
       "last_seen": "2026-07-24",
@@ -709,6 +714,16 @@
       "content_hash": "9a1a2d8da8002edc",
       "last_seen": "2026-12-12",
       "title": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM"
+    },
+    "https://arxiv.org/abs/2612.17823": {
+      "content_hash": "8753f64461cc4bf9",
+      "last_seen": "2026-12-15",
+      "title": "Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers"
+    },
+    "https://arxiv.org/abs/2612.18257": {
+      "content_hash": "7025013cd211d8ee",
+      "last_seen": "2026-12-15",
+      "title": "Micro-Level Inductive Bias Enables Macro-Level Learning of Neural Agent-Based Models"
     },
     "https://content.knowledgehub.wiley.com/hiphi-a-large-scale-benchmark-for-high-precision-human-motion-and-object-interaction/": {
       "content_hash": "64d4dbc6dfd5ba4c",
@@ -3255,6 +3270,11 @@
       "last_seen": "2026-11-29",
       "title": "OpenAI is building \"Athena\" data platform to cut down on AI agent guesswork"
     },
+    "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/": {
+      "content_hash": "31605f966b38176a",
+      "last_seen": "2026-12-15",
+      "title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat"
+    },
     "https://the-decoder.com/openai-is-now-using-ai-to-attack-its-own-ai-and-its-working-better-than-humans-ever-did/": {
       "content_hash": "45b37c9560452fde",
       "last_seen": "2026-07-16",
@@ -3269,6 +3289,11 @@
       "content_hash": "491ba23aff7f3986",
       "last_seen": "2026-08-11",
       "title": "OpenAI launches GPT-5.6-Cyber to help defenders find vulnerabilities before attackers do"
+    },
+    "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/": {
+      "content_hash": "c946b457349815c6",
+      "last_seen": "2026-12-15",
+      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video"
     },
     "https://the-decoder.com/openai-lets-employees-cash-out-another-7-billion-in-stock/": {
       "content_hash": "818cd141ac4a8e0d",
@@ -4559,6 +4584,16 @@
       "content_hash": "f28030ec8b8393a4",
       "last_seen": "2026-12-13",
       "title": "China and Britain hold diplomatic and military talks as ties thaw ahead of G20"
+    },
+    "https://www.scmp.com/news/china/diplomacy/article/3377968/inside-xi-jinpings-non-stop-beijing-miami-flight-g20-summit-talks-trump": {
+      "content_hash": "55b580dddcad48ca",
+      "last_seen": "2026-12-15",
+      "title": "Inside Xi Jinping\u2019s non-stop Beijing-Miami flight for G20 summit talks with Trump"
+    },
+    "https://www.scmp.com/news/china/diplomacy/article/3378062/xi-jinping-warns-g20-against-protectionism-china-faces-scrutiny-over-trade-surplus": {
+      "content_hash": "2b2990d4563543f6",
+      "last_seen": "2026-12-15",
+      "title": "Xi Jinping warns G20 against protectionism as China faces scrutiny over trade surplus"
     },
     "https://www.scmp.com/news/china/military/article/3356267/china-urged-fast-track-carrier-fleet-upgrades-japan-boosts-strike-power?utm_source=rss_feed": {
       "content_hash": "9c8c00425572b6d2",
@@ -6165,6 +6200,11 @@
       "last_seen": "2026-12-12",
       "title": "The Download: AI\u2019s IVF gamble and Nvidia\u2019s anti-smuggling plan"
     },
+    "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/": {
+      "content_hash": "9bf68d3796a24b5c",
+      "last_seen": "2026-12-15",
+      "title": "The Download: AI clones of doctors and not-quite-breakthroughs"
+    },
     "https://www.therobotreport.com/2026-robotics-handbook-looks-at-humanoids/": {
       "content_hash": "af9c2d7e5c9c7d6b",
       "last_seen": "2026-10-30",
@@ -6706,5 +6746,5 @@
       "title": "Zoox unveils production-ready robotaxi for U.S. expansion"
     }
   },
-  "updated_at": "2026-12-13T20:11:57.848735+00:00"
+  "updated_at": "2026-12-14T20:12:22.924325+00:00"
 }
