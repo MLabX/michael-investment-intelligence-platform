@@ -340,6 +340,11 @@
       "last_seen": "2026-12-05",
       "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity"
     },
+    "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/": {
+      "content_hash": "1f1320ed8d4bab02",
+      "last_seen": "2026-12-16",
+      "title": "The satellite launch market is broken\u2014how might we fix it?"
+    },
     "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/": {
       "content_hash": "e54500c2470e94e1",
       "last_seen": "2026-12-15",
@@ -724,6 +729,16 @@
       "content_hash": "7025013cd211d8ee",
       "last_seen": "2026-12-15",
       "title": "Micro-Level Inductive Bias Enables Macro-Level Learning of Neural Agent-Based Models"
+    },
+    "https://arxiv.org/abs/2612.19882": {
+      "content_hash": "c1724df0b45a02cf",
+      "last_seen": "2026-12-16",
+      "title": "AI Agent Governance with Formal Verification"
+    },
+    "https://arxiv.org/abs/2612.20208": {
+      "content_hash": "81e113248864e8b2",
+      "last_seen": "2026-12-16",
+      "title": "Aspirational Safety: Appraising OpenAI's Safety Case for Frontier AI Training"
     },
     "https://content.knowledgehub.wiley.com/hiphi-a-large-scale-benchmark-for-high-precision-human-motion-and-object-interaction/": {
       "content_hash": "64d4dbc6dfd5ba4c",
@@ -2515,6 +2530,11 @@
       "last_seen": "2026-06-29",
       "title": "Coinbase joins the rush to Chinese AI models as Western labs face a pricing stress test"
     },
+    "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/": {
+      "content_hash": "e1da4222458b3ef3",
+      "last_seen": "2026-12-16",
+      "title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says"
+    },
     "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/": {
       "content_hash": "21a3ae09eb53b262",
       "last_seen": "2026-12-05",
@@ -3539,6 +3559,11 @@
       "content_hash": "fc61da07c82f5322",
       "last_seen": "2026-09-26",
       "title": "Pentagon was right to slap Anthropic with a security supply chain risk label, federal court says"
+    },
+    "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/": {
+      "content_hash": "38cd32346c0a7c57",
+      "last_seen": "2026-12-16",
+      "title": "Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks"
     },
     "https://the-decoder.com/pew-study-shows-ai-written-text-has-surged-across-the-web-since-late-2022/": {
       "content_hash": "d3f67e22cc87ac33",
@@ -4594,6 +4619,11 @@
       "content_hash": "2b2990d4563543f6",
       "last_seen": "2026-12-15",
       "title": "Xi Jinping warns G20 against protectionism as China faces scrutiny over trade surplus"
+    },
+    "https://www.scmp.com/news/china/diplomacy/article/3378210/why-trumps-special-relationship-xi-fuelling-middle-powers-g2-concerns": {
+      "content_hash": "f98158306c07f4fc",
+      "last_seen": "2026-12-16",
+      "title": "Why Trump\u2019s special relationship with Xi is fuelling middle powers\u2019 G2 concerns"
     },
     "https://www.scmp.com/news/china/military/article/3356267/china-urged-fast-track-carrier-fleet-upgrades-japan-boosts-strike-power?utm_source=rss_feed": {
       "content_hash": "9c8c00425572b6d2",
@@ -5760,6 +5790,11 @@
       "last_seen": "2026-10-28",
       "title": "EU-China hybrid car deal won\u2019t really help European carmakers"
     },
+    "https://www.scmp.com/opinion/world-opinion/article/3378106/rapper-us-lawmakers-anti-chinese-rhetoric-often-ignores-facts": {
+      "content_hash": "b76f86fdff50f70d",
+      "last_seen": "2026-12-16",
+      "title": "From a rapper to US lawmakers, anti-Chinese rhetoric often ignores the facts"
+    },
     "https://www.scmp.com/plus/economy/china-economy/article/3364282/chinas-economy-cools-amid-debate-about-risks-global-crisis?utm_source=rss_feed": {
       "content_hash": "64e91ee87525298a",
       "last_seen": "2026-08-18",
@@ -6204,6 +6239,11 @@
       "content_hash": "9bf68d3796a24b5c",
       "last_seen": "2026-12-15",
       "title": "The Download: AI clones of doctors and not-quite-breakthroughs"
+    },
+    "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/": {
+      "content_hash": "b9e2f5afd04fae18",
+      "last_seen": "2026-12-16",
+      "title": "The Download: Teaching robots to move and the AI clone economy"
     },
     "https://www.therobotreport.com/2026-robotics-handbook-looks-at-humanoids/": {
       "content_hash": "af9c2d7e5c9c7d6b",
@@ -6746,5 +6786,5 @@
       "title": "Zoox unveils production-ready robotaxi for U.S. expansion"
     }
   },
-  "updated_at": "2026-12-14T20:12:22.924325+00:00"
+  "updated_at": "2026-12-15T20:11:45.961204+00:00"
 }
