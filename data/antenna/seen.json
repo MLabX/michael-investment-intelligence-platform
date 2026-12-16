@@ -740,6 +740,16 @@
       "last_seen": "2026-12-16",
       "title": "Aspirational Safety: Appraising OpenAI's Safety Case for Frontier AI Training"
     },
+    "https://arxiv.org/abs/2612.23541": {
+      "content_hash": "98decb8d865f2c35",
+      "last_seen": "2026-12-17",
+      "title": "Automated Auditing: Expanding Independent Oversight of Frontier AI Companies"
+    },
+    "https://arxiv.org/abs/2612.23547": {
+      "content_hash": "ebb8b1b7cfe8983a",
+      "last_seen": "2026-12-17",
+      "title": "How Far Can Associative Learning Take a Pretrained Language Model?"
+    },
     "https://content.knowledgehub.wiley.com/hiphi-a-large-scale-benchmark-for-high-precision-human-motion-and-object-interaction/": {
       "content_hash": "64d4dbc6dfd5ba4c",
       "last_seen": "2026-10-08",
@@ -1595,6 +1605,11 @@
       "last_seen": "2026-09-18",
       "title": "Satrec Initiative to build 10-centimeter-class optical satellites for Hanwha constellation"
     },
+    "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/": {
+      "content_hash": "26d23d462d49c941",
+      "last_seen": "2026-12-17",
+      "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities"
+    },
     "https://spacenews.com/senate-ndaa-backs-plan-to-fold-sda-space-rco-into-space-force/": {
       "content_hash": "339dbf373597fefa",
       "last_seen": "2026-06-12",
@@ -1809,6 +1824,11 @@
       "content_hash": "06d7ecd162014711",
       "last_seen": "2026-10-20",
       "title": "The Robot I Didn\u2019t Expect to Build"
+    },
+    "https://spectrum.ieee.org/ping-pong-humanoid-robot": {
+      "content_hash": "70a5276ac79215bb",
+      "last_seen": "2026-12-17",
+      "title": "Ping-Pong Robot Is a Breakthrough for Humanoids"
     },
     "https://spectrum.ieee.org/robot-emotions-visual-language-models": {
       "content_hash": "b2734a8c71d1589a",
@@ -2409,6 +2429,11 @@
       "content_hash": "de4ff5c946582ee9",
       "last_seen": "2026-09-07",
       "title": "Chatbots built an \"echo chamber of one\" and now psychiatry has to decide if \"AI psychosis\" exists"
+    },
+    "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/": {
+      "content_hash": "96f17951c11fe8e6",
+      "last_seen": "2026-12-17",
+      "title": "ChatGPT and Claude often keep using personal details after agreeing to forget them"
     },
     "https://the-decoder.com/chatgpt-now-faces-stricter-eu-oversight-as-a-very-large-search-engine/": {
       "content_hash": "f87d1032f998ef80",
@@ -3449,6 +3474,11 @@
       "content_hash": "43a0dd8b445c3540",
       "last_seen": "2026-06-12",
       "title": "OpenAI vs. Anthropic: A price war over API tokens is brewing"
+    },
+    "https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/": {
+      "content_hash": "f86051176a15cb1f",
+      "last_seen": "2026-12-17",
+      "title": "OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding"
     },
     "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/": {
       "content_hash": "265396dcabc86829",
@@ -5675,6 +5705,11 @@
       "last_seen": "2026-12-13",
       "title": "Trump to host Xi for dinner at Miami G20 but no major announcements expected: White House"
     },
+    "https://www.scmp.com/news/us/diplomacy/article/3378376/xi-jinping-leaves-china-miami-g20-summit-concludes": {
+      "content_hash": "492a69ec40f32ee3",
+      "last_seen": "2026-12-17",
+      "title": "Xi Jinping leaves for China from Miami as G20 summit concludes"
+    },
     "https://www.scmp.com/news/us/economy-trade-business/article/3373616/us-china-trade-chiefs-hold-call-ahead-trump-xi-summit-shenzhen": {
       "content_hash": "d9d16461b2a6dfd7",
       "last_seen": "2026-11-07",
@@ -6510,6 +6545,11 @@
       "last_seen": "2026-10-04",
       "title": "Inside Omron\u2019s next-generation LD mobile robots"
     },
+    "https://www.therobotreport.com/inside-siemens-humanoid-robot-tests-with-pia-automation-and-agibot/": {
+      "content_hash": "b32fc9de08df6471",
+      "last_seen": "2026-12-17",
+      "title": "Inside Siemens\u2019 humanoid robot tests with PIA Automation and AGIBOT"
+    },
     "https://www.therobotreport.com/inside-xrzero-g0-a-new-2000-hour-open-dataset-for-robotics-research/": {
       "content_hash": "a5db537c513c95ea",
       "last_seen": "2026-06-12",
@@ -6786,5 +6826,5 @@
       "title": "Zoox unveils production-ready robotaxi for U.S. expansion"
     }
   },
-  "updated_at": "2026-12-15T20:11:45.961204+00:00"
+  "updated_at": "2026-12-16T20:10:23.726583+00:00"
 }
