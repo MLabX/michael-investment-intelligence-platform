@@ -750,6 +750,16 @@
       "last_seen": "2026-12-17",
       "title": "How Far Can Associative Learning Take a Pretrained Language Model?"
     },
+    "https://arxiv.org/abs/2612.25471": {
+      "content_hash": "6097f5e19ebfa8b8",
+      "last_seen": "2026-12-18",
+      "title": "Can LLMs Plan Without PDDL Post-Training?"
+    },
+    "https://arxiv.org/abs/2612.25636": {
+      "content_hash": "9231e4398ee6d396",
+      "last_seen": "2026-12-18",
+      "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents"
+    },
     "https://content.knowledgehub.wiley.com/hiphi-a-large-scale-benchmark-for-high-precision-human-motion-and-object-interaction/": {
       "content_hash": "64d4dbc6dfd5ba4c",
       "last_seen": "2026-10-08",
@@ -1470,6 +1480,11 @@
       "last_seen": "2026-06-15",
       "title": "Missile production push runs into solid rocket motor bottleneck"
     },
+    "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/": {
+      "content_hash": "2fb60b2b599197aa",
+      "last_seen": "2026-12-18",
+      "title": "Moog to Provide Cruise Stage Thrusters for NASA\u2019s SkyFall Mars Mission"
+    },
     "https://spacenews.com/more-satellites-watch-the-battlefield-putting-a-premium-on-making-sense-of-the-data/": {
       "content_hash": "486e284c976ad7c5",
       "last_seen": "2026-09-16",
@@ -1774,6 +1789,11 @@
       "content_hash": "84cc63ccb1dae126",
       "last_seen": "2026-08-18",
       "title": "ULA names Peller as new CEO"
+    },
+    "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/": {
+      "content_hash": "261db04a4a8aaf9d",
+      "last_seen": "2026-12-18",
+      "title": "Using space to fix the weather forecast with Rei Goffer"
     },
     "https://spacenews.com/vast-establishes-division-for-national-security-projects/": {
       "content_hash": "0f18726fe8889693",
@@ -2344,6 +2364,11 @@
       "content_hash": "d960ac2696003ed7",
       "last_seen": "2026-07-12",
       "title": "Apple sues OpenAI for allegedly running a \"coordinated campaign\" to steal trade secrets through poached employees"
+    },
+    "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/": {
+      "content_hash": "ca7f7b8ca5226985",
+      "last_seen": "2026-12-18",
+      "title": "Arm and Anthropic want one standard for AI agents in robotics and industry"
     },
     "https://the-decoder.com/asml-locks-in-tsmc-samsung-and-intel-while-huawei-races-to-break-its-grip/": {
       "content_hash": "468a910b60a4f824",
@@ -3509,6 +3534,11 @@
       "content_hash": "443902fe25c96c09",
       "last_seen": "2026-11-13",
       "title": "OpenAI\u2019s data suggests that frontier models are hiding their thoughts because developers optimize for capability and compute"
+    },
+    "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/": {
+      "content_hash": "b0027287df93f17e",
+      "last_seen": "2026-12-18",
+      "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues"
     },
     "https://the-decoder.com/openais-first-custom-chip-jalapeno-reportedly-beats-nvidias-blackwell-and-rubin-in-inference-benchmarks/": {
       "content_hash": "f3ff8bbb473b8373",
@@ -5580,6 +5610,11 @@
       "last_seen": "2026-12-06",
       "title": "China\u2019s Tianwen-2 probe collects first samples from near-Earth asteroid 2016 HO3"
     },
+    "https://www.scmp.com/news/china/science/article/3378460/chinese-diaspora-scientists-could-be-powering-more-half-top-tier-us-research": {
+      "content_hash": "bd2d3ea5f3140776",
+      "last_seen": "2026-12-18",
+      "title": "Chinese diaspora scientists could be powering over half of top-tier US research: study"
+    },
     "https://www.scmp.com/news/hong-kong/article/3361910/black-lake-ceos-strategy-sell-ai-solutions-factories-turn-food-couriers?utm_source=rss_feed": {
       "content_hash": "78d3236efe5b8a6c",
       "last_seen": "2026-07-28",
@@ -5809,6 +5844,11 @@
       "content_hash": "7f814265744191a7",
       "last_seen": "2026-12-07",
       "title": "China has little to lose and much to gain if it connects Kim and Trump"
+    },
+    "https://www.scmp.com/opinion/china-opinion/article/3378197/xi-and-trump-offer-contrasting-visions-prosperity-g20": {
+      "content_hash": "52993a02a586af5e",
+      "last_seen": "2026-12-18",
+      "title": "Xi and Trump offer contrasting visions of prosperity at G20"
     },
     "https://www.scmp.com/opinion/hong-kong-opinion/article/3369468/hong-kongs-bridge-gold-completes-chinas-yuan-ambition?utm_source=rss_feed": {
       "content_hash": "a69a6a7e7364dcc4",
@@ -6826,5 +6866,5 @@
       "title": "Zoox unveils production-ready robotaxi for U.S. expansion"
     }
   },
-  "updated_at": "2026-12-16T20:10:23.726583+00:00"
+  "updated_at": "2026-12-17T20:09:09.677326+00:00"
 }
