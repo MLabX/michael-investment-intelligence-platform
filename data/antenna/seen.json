@@ -960,6 +960,11 @@
       "last_seen": "2026-12-20",
       "title": "The Great Recession and fertility"
     },
+    "https://marginalrevolution.com/marginalrevolution/2026/12/toward-a-theory-of-which-countries-have-good-food.html?utm_source=rss&utm_medium=rss&utm_campaign=toward-a-theory-of-which-countries-have-good-food": {
+      "content_hash": "ef2b4c2cb4cb9445",
+      "last_seen": "2026-12-21",
+      "title": "Toward a theory of which countries have good food"
+    },
     "https://spaceflightnow.com/2026/06/07/live-coverage-spacex-to-launch-falcon-9-rocket-booster-on-record-breaking-35th-flight/": {
       "content_hash": "251420b1eff3d469",
       "last_seen": "2026-06-08",
@@ -1099,6 +1104,11 @@
       "content_hash": "3386a7446029d2c9",
       "last_seen": "2026-12-20",
       "title": "SpaceX launches Amazon Leo satellites from Florida"
+    },
+    "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/": {
+      "content_hash": "753a631903cf4e73",
+      "last_seen": "2026-12-21",
+      "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16"
     },
     "https://spacenews.com/a-new-test-for-space-force-acquisition/": {
       "content_hash": "8d0878c7cd30c319",
@@ -3305,6 +3315,11 @@
       "last_seen": "2026-09-04",
       "title": "OpenAI CEO Sam Altman warns of \"unsustainable silliness\" in compute buildout"
     },
+    "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/": {
+      "content_hash": "d6c206973739c9b2",
+      "last_seen": "2026-12-21",
+      "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics"
+    },
     "https://the-decoder.com/openai-claims-responsibility-for-the-hugging-face-hack-after-its-own-models-escaped-a-test-sandbox/": {
       "content_hash": "439dec9b93f832bb",
       "last_seen": "2026-07-23",
@@ -3514,6 +3529,11 @@
       "content_hash": "a6f6282a81a16fd7",
       "last_seen": "2026-10-31",
       "title": "OpenAI sets new behavioral guidelines for AI models that have already proven hard to control"
+    },
+    "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/": {
+      "content_hash": "de6ea0a2438ddd3b",
+      "last_seen": "2026-12-21",
+      "title": "OpenAI shows the AI self-optimization potential Anthropic warned about"
     },
     "https://the-decoder.com/openai-signs-record-ohio-data-center-lease-with-nvidia-backing-up-to-105-billion/": {
       "content_hash": "3adf97f3b96996d3",
@@ -4710,6 +4730,11 @@
       "last_seen": "2026-12-16",
       "title": "Why Trump\u2019s special relationship with Xi is fuelling middle powers\u2019 G2 concerns"
     },
+    "https://www.scmp.com/news/china/diplomacy/article/3378663/why-african-traders-are-pushing-back-against-chinese-discount-retailers": {
+      "content_hash": "766222d96c16cf8a",
+      "last_seen": "2026-12-21",
+      "title": "Why African traders are pushing back against Chinese discount retailers"
+    },
     "https://www.scmp.com/news/china/diplomacy/article/3378722/wang-yi-calls-joint-ai-guard-rails-china-led-body-holds-first-plenary-session": {
       "content_hash": "70abebfc4e48efc0",
       "last_seen": "2026-12-20",
@@ -5885,6 +5910,11 @@
       "last_seen": "2026-12-18",
       "title": "Xi and Trump offer contrasting visions of prosperity at G20"
     },
+    "https://www.scmp.com/opinion/china-opinion/article/3378356/how-hong-kong-can-play-vital-role-chinas-reunification-project": {
+      "content_hash": "b92c1298adbaa033",
+      "last_seen": "2026-12-21",
+      "title": "How Hong Kong can play a vital role in China\u2019s reunification project"
+    },
     "https://www.scmp.com/opinion/hong-kong-opinion/article/3369468/hong-kongs-bridge-gold-completes-chinas-yuan-ambition?utm_source=rss_feed": {
       "content_hash": "a69a6a7e7364dcc4",
       "last_seen": "2026-10-07",
@@ -6099,6 +6129,16 @@
       "content_hash": "07581ce39ddf3b53",
       "last_seen": "2026-12-14",
       "title": "China Is Falling for a Sport You Can Play With a Frying Pan"
+    },
+    "https://www.sixthtone.com/news/1019400/translation beyond words: how illustrations brought foreign learning to life in imperial china": {
+      "content_hash": "233cb7f7a654cb5b",
+      "last_seen": "2026-12-21",
+      "title": "Translation Beyond Words: How Illustrations Brought Foreign Learning to Life in Imperial China"
+    },
+    "https://www.sixthtone.com/news/1019407/achoo! can a father\u2019s nursery rhymes help keep shanghainese alive?": {
+      "content_hash": "f658466388cacebf",
+      "last_seen": "2026-12-21",
+      "title": "Achoo! Can a Father\u2019s Nursery Rhymes Help Keep Shanghainese Alive?"
     },
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/": {
       "content_hash": "d47907333eec59fe",
@@ -6906,5 +6946,5 @@
       "title": "Zoox unveils production-ready robotaxi for U.S. expansion"
     }
   },
-  "updated_at": "2026-12-19T20:08:31.618489+00:00"
+  "updated_at": "2026-12-20T20:12:52.657596+00:00"
 }
