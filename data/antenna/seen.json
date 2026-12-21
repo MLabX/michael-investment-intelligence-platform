@@ -760,6 +760,16 @@
       "last_seen": "2026-12-18",
       "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents"
     },
+    "https://arxiv.org/abs/2612.30579": {
+      "content_hash": "eb7c85399ff17b12",
+      "last_seen": "2026-12-22",
+      "title": "Learning the Optimized Transformer Structure from Generalized Residual Constrained Training"
+    },
+    "https://arxiv.org/abs/2612.30761": {
+      "content_hash": "771d7a4f7919dd84",
+      "last_seen": "2026-12-22",
+      "title": "Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and Selective Convergence"
+    },
     "https://content.knowledgehub.wiley.com/hiphi-a-large-scale-benchmark-for-high-precision-human-motion-and-object-interaction/": {
       "content_hash": "64d4dbc6dfd5ba4c",
       "last_seen": "2026-10-08",
@@ -3390,6 +3400,11 @@
       "last_seen": "2026-07-16",
       "title": "OpenAI is now using AI to attack its own AI, and it's working better than humans ever did"
     },
+    "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/": {
+      "content_hash": "f03408e5b5dd70c2",
+      "last_seen": "2026-12-22",
+      "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners"
+    },
     "https://the-decoder.com/openai-is-steering-chatgpt-users-toward-more-paid-usage/": {
       "content_hash": "6a9985f8323b724b",
       "last_seen": "2026-11-02",
@@ -3539,6 +3554,11 @@
       "content_hash": "3adf97f3b96996d3",
       "last_seen": "2026-08-18",
       "title": "OpenAI signs record Ohio data center lease with Nvidia backing up to $105 billion"
+    },
+    "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/": {
+      "content_hash": "03e8f406805fbf41",
+      "last_seen": "2026-12-22",
+      "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development"
     },
     "https://the-decoder.com/openai-vs-anthropic-a-price-war-over-api-tokens-is-brewing/": {
       "content_hash": "43a0dd8b445c3540",
@@ -4740,6 +4760,11 @@
       "last_seen": "2026-12-20",
       "title": "Wang Yi calls for joint AI guard rails as China-led body holds first plenary session"
     },
+    "https://www.scmp.com/news/china/diplomacy/article/3378874/china-wont-change-development-model-due-western-pressure-leading-scholar-says": {
+      "content_hash": "de1118700ca97627",
+      "last_seen": "2026-12-22",
+      "title": "China won\u2019t change development model due to Western pressure, leading scholar says"
+    },
     "https://www.scmp.com/news/china/military/article/3356267/china-urged-fast-track-carrier-fleet-upgrades-japan-boosts-strike-power?utm_source=rss_feed": {
       "content_hash": "9c8c00425572b6d2",
       "last_seen": "2026-06-08",
@@ -5179,6 +5204,11 @@
       "content_hash": "c7e5c92842cbbf6c",
       "last_seen": "2026-12-09",
       "title": "How Chinese Vice-Premier Zhang Guoqing\u2019s dual Shanghai role buys Beijing time before 2027"
+    },
+    "https://www.scmp.com/news/china/politics/article/3378860/verbal-slip-or-signal-xi-trumps-made-china-chips-remark-unsettles-taipei": {
+      "content_hash": "14b99439160894bb",
+      "last_seen": "2026-12-22",
+      "title": "Verbal slip or signal to Xi? Trump\u2019s \u2018made in China\u2019 chips remark unsettles Taipei"
     },
     "https://www.scmp.com/news/china/science/article/3356321/china-begins-large-scale-delivery-gallium-chips-space-ground-6g-network?utm_source=rss_feed": {
       "content_hash": "5e112270454ea097",
@@ -6395,6 +6425,11 @@
       "last_seen": "2026-12-16",
       "title": "The Download: Teaching robots to move and the AI clone economy"
     },
+    "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/": {
+      "content_hash": "6989c663f03f57e8",
+      "last_seen": "2026-12-22",
+      "title": "Why biologists sense an AI reckoning ahead"
+    },
     "https://www.therobotreport.com/2026-robotics-handbook-looks-at-humanoids/": {
       "content_hash": "af9c2d7e5c9c7d6b",
       "last_seen": "2026-10-30",
@@ -6850,6 +6885,11 @@
       "last_seen": "2026-07-08",
       "title": "Tesollo initiates IPO process while developing humanoid hands"
     },
+    "https://www.therobotreport.com/the-2026-robotics-year-in-review/": {
+      "content_hash": "b861de9f7fb1b070",
+      "last_seen": "2026-12-22",
+      "title": "The 2026 robotics year in review"
+    },
     "https://www.therobotreport.com/the-manufacturing-data-gap-holding-back-physical-ai/": {
       "content_hash": "9ed9aa21f5b5c96b",
       "last_seen": "2026-11-23",
@@ -6946,5 +6986,5 @@
       "title": "Zoox unveils production-ready robotaxi for U.S. expansion"
     }
   },
-  "updated_at": "2026-12-20T20:12:52.657596+00:00"
+  "updated_at": "2026-12-21T20:09:19.609026+00:00"
 }
