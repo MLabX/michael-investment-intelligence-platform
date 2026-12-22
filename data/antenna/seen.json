@@ -770,6 +770,16 @@
       "last_seen": "2026-12-22",
       "title": "Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and Selective Convergence"
     },
+    "https://arxiv.org/abs/2612.32598": {
+      "content_hash": "3e6449ccd900a7d9",
+      "last_seen": "2026-12-23",
+      "title": "Surge-RSI: Benchmarking Frontier Models as Post-Training Researchers"
+    },
+    "https://arxiv.org/abs/2612.33171": {
+      "content_hash": "ff00d4502c8afbdb",
+      "last_seen": "2026-12-23",
+      "title": "PostTrainBench-Pro: How Well Can AI Agents Post-Train Domain-Level Capabilities under Controlled Compute?"
+    },
     "https://content.knowledgehub.wiley.com/hiphi-a-large-scale-benchmark-for-high-precision-human-motion-and-object-interaction/": {
       "content_hash": "64d4dbc6dfd5ba4c",
       "last_seen": "2026-10-08",
@@ -1459,6 +1469,11 @@
       "content_hash": "9679ca9cc7e1999a",
       "last_seen": "2026-07-22",
       "title": "Italian startup ORiS raises funding for laser power-beaming technology"
+    },
+    "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/": {
+      "content_hash": "c05c0e77e1de5c22",
+      "last_seen": "2026-12-23",
+      "title": "Italian startup Space Industries maps growth plans for new factory"
     },
     "https://spacenews.com/jena-optronik-is-proud-to-partner-with-mda-space-for-its-first-astro-hp-mission/": {
       "content_hash": "9ae8c7a510a39dff",
@@ -2210,6 +2225,11 @@
       "last_seen": "2026-09-24",
       "title": "Anthropic engineer explains why Claude's writing got worse although the model got smarter"
     },
+    "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/": {
+      "content_hash": "50b1e897287af0ea",
+      "last_seen": "2026-12-23",
+      "title": "Anthropic filters out select training data that could turn Claude against the company"
+    },
     "https://the-decoder.com/anthropic-gives-metr-inside-access-to-audit-its-ai-models-and-safety-practices/": {
       "content_hash": "c85f327a5d30f602",
       "last_seen": "2026-10-17",
@@ -2284,6 +2304,11 @@
       "content_hash": "2c75e2c429faa291",
       "last_seen": "2026-09-08",
       "title": "Anthropic reportedly signs $517 billion in compute deals after Dario Amodei warned rivals about reckless risk"
+    },
+    "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/": {
+      "content_hash": "0a92e48825ca8702",
+      "last_seen": "2026-12-23",
+      "title": "Anthropic says AI agents now handle roughly half of its AI research work"
     },
     "https://the-decoder.com/anthropic-says-ai-is-eroding-nvidias-cuda-lead-cutting-an-amd-chip-switch-from-months-to-three-days/": {
       "content_hash": "72fc714411faa577",
@@ -4765,6 +4790,16 @@
       "last_seen": "2026-12-22",
       "title": "China won\u2019t change development model due to Western pressure, leading scholar says"
     },
+    "https://www.scmp.com/news/china/diplomacy/article/3378971/could-better-us-china-ties-also-bring-stability-beijing-and-tokyo": {
+      "content_hash": "e4ec83ccd7f94c6e",
+      "last_seen": "2026-12-23",
+      "title": "Could better US-China ties also bring stability for Beijing and Tokyo?"
+    },
+    "https://www.scmp.com/news/china/diplomacy/article/3378979/china-and-central-asian-nations-vow-boost-mineral-supply-chain-links": {
+      "content_hash": "e8b0737f4121c88a",
+      "last_seen": "2026-12-23",
+      "title": "China and Central Asian nations vow to boost mineral supply chain links"
+    },
     "https://www.scmp.com/news/china/military/article/3356267/china-urged-fast-track-carrier-fleet-upgrades-japan-boosts-strike-power?utm_source=rss_feed": {
       "content_hash": "9c8c00425572b6d2",
       "last_seen": "2026-06-08",
@@ -6430,6 +6465,11 @@
       "last_seen": "2026-12-22",
       "title": "Why biologists sense an AI reckoning ahead"
     },
+    "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/": {
+      "content_hash": "2b9bdd0814537083",
+      "last_seen": "2026-12-23",
+      "title": "AI in science: 5 existential questions, answered"
+    },
     "https://www.therobotreport.com/2026-robotics-handbook-looks-at-humanoids/": {
       "content_hash": "af9c2d7e5c9c7d6b",
       "last_seen": "2026-10-30",
@@ -6986,5 +7026,5 @@
       "title": "Zoox unveils production-ready robotaxi for U.S. expansion"
     }
   },
-  "updated_at": "2026-12-21T20:09:19.609026+00:00"
+  "updated_at": "2026-12-22T20:09:47.046883+00:00"
 }
