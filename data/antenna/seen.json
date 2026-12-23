@@ -345,6 +345,11 @@
       "last_seen": "2026-12-16",
       "title": "The satellite launch market is broken\u2014how might we fix it?"
     },
+    "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/": {
+      "content_hash": "39afe8f7fdc9b327",
+      "last_seen": "2026-12-24",
+      "title": "Starship\u2019s triumph in Texas this week is a victory for NASA, too"
+    },
     "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/": {
       "content_hash": "e54500c2470e94e1",
       "last_seen": "2026-12-15",
@@ -1130,6 +1135,11 @@
       "last_seen": "2026-12-21",
       "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16"
     },
+    "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/": {
+      "content_hash": "26a825ee284d5adc",
+      "last_seen": "2026-12-24",
+      "title": "Double catch: historic milestone for SpaceX\u2019s revolutionary Starship launcher"
+    },
     "https://spacenews.com/a-new-test-for-space-force-acquisition/": {
       "content_hash": "8d0878c7cd30c319",
       "last_seen": "2026-12-11",
@@ -1905,6 +1915,11 @@
       "last_seen": "2026-06-14",
       "title": "Visual Language Models Train Robots to Read Human Emotions"
     },
+    "https://spectrum.ieee.org/top-robots-stories-2026": {
+      "content_hash": "8905d9f46dffb1ed",
+      "last_seen": "2026-12-24",
+      "title": "The Top 5 Robotics Stories of 2026"
+    },
     "https://spectrum.ieee.org/video-friday-bioinspired-robotics": {
       "content_hash": "5ff72c7264942a80",
       "last_seen": "2026-10-04",
@@ -2227,7 +2242,7 @@
     },
     "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/": {
       "content_hash": "50b1e897287af0ea",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "title": "Anthropic filters out select training data that could turn Claude against the company"
     },
     "https://the-decoder.com/anthropic-gives-metr-inside-access-to-audit-its-ai-models-and-safety-practices/": {
@@ -2384,6 +2399,11 @@
       "content_hash": "a88551d60855e100",
       "last_seen": "2026-07-23",
       "title": "Anthropic will deploy 2 gigawatts of AMD GPUs for Claude in a deal worth up to $5 billion"
+    },
+    "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/": {
+      "content_hash": "38bcbeb144a20592",
+      "last_seen": "2026-12-24",
+      "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control\u2014or maybe not"
     },
     "https://the-decoder.com/anthropics-claude-can-now-orchestrate-up-to-1000-ai-agents-in-parallel-through-dynamic-workflows/": {
       "content_hash": "81205bf07fc38cab",
@@ -4775,6 +4795,11 @@
       "last_seen": "2026-12-16",
       "title": "Why Trump\u2019s special relationship with Xi is fuelling middle powers\u2019 G2 concerns"
     },
+    "https://www.scmp.com/news/china/diplomacy/article/3378212/peng-liyuans-fashion-soft-power-cultural-diplomacy-chinese-first-ladys-year-spotlight": {
+      "content_hash": "be94e1d1858184bf",
+      "last_seen": "2026-12-24",
+      "title": "Peng Liyuan\u2019s fashion soft power, cultural diplomacy: Chinese first lady\u2019s year in spotlight"
+    },
     "https://www.scmp.com/news/china/diplomacy/article/3378663/why-african-traders-are-pushing-back-against-chinese-discount-retailers": {
       "content_hash": "766222d96c16cf8a",
       "last_seen": "2026-12-21",
@@ -4799,6 +4824,11 @@
       "content_hash": "e8b0737f4121c88a",
       "last_seen": "2026-12-23",
       "title": "China and Central Asian nations vow to boost mineral supply chain links"
+    },
+    "https://www.scmp.com/news/china/diplomacy/article/3379085/brazil-finally-says-sorry-9-chinese-citizens-jailed-and-tortured-1964-coup": {
+      "content_hash": "1ed2e830ca82ac0c",
+      "last_seen": "2026-12-24",
+      "title": "Brazil finally says sorry to 9 Chinese citizens jailed and tortured in 1964 coup"
     },
     "https://www.scmp.com/news/china/military/article/3356267/china-urged-fast-track-carrier-fleet-upgrades-japan-boosts-strike-power?utm_source=rss_feed": {
       "content_hash": "9c8c00425572b6d2",
@@ -6470,6 +6500,11 @@
       "last_seen": "2026-12-23",
       "title": "AI in science: 5 existential questions, answered"
     },
+    "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/": {
+      "content_hash": "0e0134e27f926f9c",
+      "last_seen": "2026-12-24",
+      "title": "The Download: Science\u2019s existential AI crisis and the right to know"
+    },
     "https://www.therobotreport.com/2026-robotics-handbook-looks-at-humanoids/": {
       "content_hash": "af9c2d7e5c9c7d6b",
       "last_seen": "2026-10-30",
@@ -7026,5 +7061,5 @@
       "title": "Zoox unveils production-ready robotaxi for U.S. expansion"
     }
   },
-  "updated_at": "2026-12-22T20:09:47.046883+00:00"
+  "updated_at": "2026-12-23T20:09:31.936880+00:00"
 }
