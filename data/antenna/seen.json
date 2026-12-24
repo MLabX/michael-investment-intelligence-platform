@@ -785,6 +785,16 @@
       "last_seen": "2026-12-23",
       "title": "PostTrainBench-Pro: How Well Can AI Agents Post-Train Domain-Level Capabilities under Controlled Compute?"
     },
+    "https://arxiv.org/abs/2612.38306": {
+      "content_hash": "2720a89f4b54b256",
+      "last_seen": "2026-12-25",
+      "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model"
+    },
+    "https://arxiv.org/abs/2612.38776": {
+      "content_hash": "31c2191f28159c7d",
+      "last_seen": "2026-12-25",
+      "title": "IFRoboEval: Compositional Evaluation of Fine-Grained Instruction Following in Robotic Manipulation"
+    },
     "https://content.knowledgehub.wiley.com/hiphi-a-large-scale-benchmark-for-high-precision-human-motion-and-object-interaction/": {
       "content_hash": "64d4dbc6dfd5ba4c",
       "last_seen": "2026-10-08",
@@ -1960,6 +1970,11 @@
       "last_seen": "2026-10-31",
       "title": "Video Friday: Spot Plays to Show Its Whole-Body Manipulation"
     },
+    "https://spectrum.ieee.org/wheeled-humanoid-robot": {
+      "content_hash": "f9cc648b733b0f52",
+      "last_seen": "2026-12-25",
+      "title": "Humanoid Robots Take a Step Back From Legs"
+    },
     "https://the-decoder.com/406-scientists-demand-ai-models-be-cut-off-from-the-internet-immediately/": {
       "content_hash": "f38b00c5104bcc14",
       "last_seen": "2026-10-14",
@@ -2319,6 +2334,11 @@
       "content_hash": "2c75e2c429faa291",
       "last_seen": "2026-09-08",
       "title": "Anthropic reportedly signs $517 billion in compute deals after Dario Amodei warned rivals about reckless risk"
+    },
+    "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/": {
+      "content_hash": "3cc1b768bbfcc657",
+      "last_seen": "2026-12-25",
+      "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research"
     },
     "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/": {
       "content_hash": "0a92e48825ca8702",
@@ -3444,6 +3464,11 @@
       "content_hash": "45b37c9560452fde",
       "last_seen": "2026-07-16",
       "title": "OpenAI is now using AI to attack its own AI, and it's working better than humans ever did"
+    },
+    "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/": {
+      "content_hash": "0dfe95c14062d6e1",
+      "last_seen": "2026-12-25",
+      "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI"
     },
     "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/": {
       "content_hash": "f03408e5b5dd70c2",
@@ -4830,6 +4855,11 @@
       "last_seen": "2026-12-24",
       "title": "Brazil finally says sorry to 9 Chinese citizens jailed and tortured in 1964 coup"
     },
+    "https://www.scmp.com/news/china/diplomacy/article/3379263/china-patrols-near-sabina-shoal-push-routine-presence-contested-waters": {
+      "content_hash": "d2baa793bc0829e4",
+      "last_seen": "2026-12-25",
+      "title": "China patrols near Sabina Shoal in push for routine presence in contested waters"
+    },
     "https://www.scmp.com/news/china/military/article/3356267/china-urged-fast-track-carrier-fleet-upgrades-japan-boosts-strike-power?utm_source=rss_feed": {
       "content_hash": "9c8c00425572b6d2",
       "last_seen": "2026-06-08",
@@ -5274,6 +5304,11 @@
       "content_hash": "14b99439160894bb",
       "last_seen": "2026-12-22",
       "title": "Verbal slip or signal to Xi? Trump\u2019s \u2018made in China\u2019 chips remark unsettles Taipei"
+    },
+    "https://www.scmp.com/news/china/politics/article/3379265/forget-christmas-eve-chinese-state-media-pushes-korean-war-victory-date": {
+      "content_hash": "f146571a94e23a73",
+      "last_seen": "2026-12-25",
+      "title": "Forget Christmas Eve? Chinese state media pushes Korean war victory date"
     },
     "https://www.scmp.com/news/china/science/article/3356321/china-begins-large-scale-delivery-gallium-chips-space-ground-6g-network?utm_source=rss_feed": {
       "content_hash": "5e112270454ea097",
@@ -6505,6 +6540,11 @@
       "last_seen": "2026-12-24",
       "title": "The Download: Science\u2019s existential AI crisis and the right to know"
     },
+    "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/": {
+      "content_hash": "aa342e21decf5289",
+      "last_seen": "2026-12-25",
+      "title": "AI is giving people an extreme case of future shock"
+    },
     "https://www.therobotreport.com/2026-robotics-handbook-looks-at-humanoids/": {
       "content_hash": "af9c2d7e5c9c7d6b",
       "last_seen": "2026-10-30",
@@ -7061,5 +7101,5 @@
       "title": "Zoox unveils production-ready robotaxi for U.S. expansion"
     }
   },
-  "updated_at": "2026-12-23T20:09:31.936880+00:00"
+  "updated_at": "2026-12-24T20:09:10.869976+00:00"
 }
