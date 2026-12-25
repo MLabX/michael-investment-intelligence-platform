@@ -785,6 +785,11 @@
       "last_seen": "2026-12-23",
       "title": "PostTrainBench-Pro: How Well Can AI Agents Post-Train Domain-Level Capabilities under Controlled Compute?"
     },
+    "https://arxiv.org/abs/2612.38017": {
+      "content_hash": "f53d7670fcae767f",
+      "last_seen": "2026-12-26",
+      "title": "Small Language Models as Autonomous Operational Agents"
+    },
     "https://arxiv.org/abs/2612.38306": {
       "content_hash": "2720a89f4b54b256",
       "last_seen": "2026-12-25",
@@ -794,6 +799,11 @@
       "content_hash": "31c2191f28159c7d",
       "last_seen": "2026-12-25",
       "title": "IFRoboEval: Compositional Evaluation of Fine-Grained Instruction Following in Robotic Manipulation"
+    },
+    "https://arxiv.org/abs/2612.39189": {
+      "content_hash": "c4b78ff115bde5f8",
+      "last_seen": "2026-12-26",
+      "title": "MetaEnv: Learning to Build an Agent-Native World"
     },
     "https://content.knowledgehub.wiley.com/hiphi-a-large-scale-benchmark-for-high-precision-human-motion-and-object-interaction/": {
       "content_hash": "64d4dbc6dfd5ba4c",
@@ -959,6 +969,11 @@
       "content_hash": "46993a0d37c3b6d1",
       "last_seen": "2026-11-02",
       "title": "Those new service sector jobs?"
+    },
+    "https://marginalrevolution.com/marginalrevolution/2026/12/christmas-assorted-links-9.html?utm_source=rss&utm_medium=rss&utm_campaign=christmas-assorted-links-9": {
+      "content_hash": "3df33652674e1b81",
+      "last_seen": "2026-12-26",
+      "title": "Christmas assorted links"
     },
     "https://marginalrevolution.com/marginalrevolution/2026/12/dealing-with-robots-and-existential-risk-from-the-comments.html?utm_source=rss&utm_medium=rss&utm_campaign=dealing-with-robots-and-existential-risk-from-the-comments": {
       "content_hash": "0b2d94989dac536c",
@@ -2790,6 +2805,11 @@
       "last_seen": "2026-06-23",
       "title": "Five Eyes intelligence alliance says frontier AI models could reshape offensive cyber ops in months"
     },
+    "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/": {
+      "content_hash": "f5684093208ac141",
+      "last_seen": "2026-12-26",
+      "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use"
+    },
     "https://the-decoder.com/former-openai-researcher-says-he-found-nvidia-blackwell-fingerprints-hidden-inside-six-chinese-ai-models/": {
       "content_hash": "933c51096f999cb7",
       "last_seen": "2026-11-14",
@@ -3244,6 +3264,11 @@
       "content_hash": "c082506b6190cd60",
       "last_seen": "2026-07-26",
       "title": "New reports reveal the extent of OpenAI's loss of control during the autonomous hack on Hugging Face"
+    },
+    "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/": {
+      "content_hash": "3b3fb3e18a6753e4",
+      "last_seen": "2026-12-26",
+      "title": "New text models aim to fool AI detectors into thinking a human wrote the text"
     },
     "https://the-decoder.com/nobel-laureates-and-ai-leaders-warn-the-window-to-prepare-for-ais-economic-impact-is-closing-fast/": {
       "content_hash": "f499961043554c59",
@@ -4859,6 +4884,16 @@
       "content_hash": "d2baa793bc0829e4",
       "last_seen": "2026-12-25",
       "title": "China patrols near Sabina Shoal in push for routine presence in contested waters"
+    },
+    "https://www.scmp.com/news/china/diplomacy/article/3379321/beyond-beijing-why-so-many-world-leaders-went-chinas-industrial-hubs-2026": {
+      "content_hash": "8e3961bec481f99e",
+      "last_seen": "2026-12-26",
+      "title": "Beyond Beijing: why so many world leaders went to China\u2019s industrial hubs in 2026"
+    },
+    "https://www.scmp.com/news/china/diplomacy/article/3379356/can-china-russia-ties-survive-shifting-balance-power": {
+      "content_hash": "b1bef5ddbd63d67b",
+      "last_seen": "2026-12-26",
+      "title": "Can China-Russia ties survive a shifting balance of power?"
     },
     "https://www.scmp.com/news/china/military/article/3356267/china-urged-fast-track-carrier-fleet-upgrades-japan-boosts-strike-power?utm_source=rss_feed": {
       "content_hash": "9c8c00425572b6d2",
@@ -6545,6 +6580,11 @@
       "last_seen": "2026-12-25",
       "title": "AI is giving people an extreme case of future shock"
     },
+    "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/": {
+      "content_hash": "52df4e04f005eade",
+      "last_seen": "2026-12-26",
+      "title": "Tiny trackers are unlocking the lives of insects"
+    },
     "https://www.therobotreport.com/2026-robotics-handbook-looks-at-humanoids/": {
       "content_hash": "af9c2d7e5c9c7d6b",
       "last_seen": "2026-10-30",
@@ -7101,5 +7141,5 @@
       "title": "Zoox unveils production-ready robotaxi for U.S. expansion"
     }
   },
-  "updated_at": "2026-12-24T20:09:10.869976+00:00"
+  "updated_at": "2026-12-25T20:09:04.590440+00:00"
 }
