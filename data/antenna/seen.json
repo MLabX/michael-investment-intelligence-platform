@@ -805,6 +805,16 @@
       "last_seen": "2026-12-26",
       "title": "MetaEnv: Learning to Build an Agent-Native World"
     },
+    "https://arxiv.org/abs/2612.39780": {
+      "content_hash": "7a6a793c0f86dccb",
+      "last_seen": "2026-12-27",
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models"
+    },
+    "https://arxiv.org/abs/2612.40394": {
+      "content_hash": "3532ba88e16ad06e",
+      "last_seen": "2026-12-27",
+      "title": "DECANT What You Distill: Trait-Agnostic Removal of Subliminal Traits via Drift-Guided Adapter Pruning"
+    },
     "https://content.knowledgehub.wiley.com/hiphi-a-large-scale-benchmark-for-high-precision-human-motion-and-object-interaction/": {
       "content_hash": "64d4dbc6dfd5ba4c",
       "last_seen": "2026-10-08",
@@ -995,6 +1005,11 @@
       "last_seen": "2026-12-13",
       "title": "Saturday assorted links"
     },
+    "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-592": {
+      "content_hash": "5aeb9c782b6e2225",
+      "last_seen": "2026-12-27",
+      "title": "Saturday assorted links"
+    },
     "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-593.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-593": {
       "content_hash": "afe051af1aa9924f",
       "last_seen": "2026-12-07",
@@ -1164,6 +1179,11 @@
       "content_hash": "26a825ee284d5adc",
       "last_seen": "2026-12-24",
       "title": "Double catch: historic milestone for SpaceX\u2019s revolutionary Starship launcher"
+    },
+    "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/": {
+      "content_hash": "c97b18e860fa292f",
+      "last_seen": "2026-12-27",
+      "title": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays"
     },
     "https://spacenews.com/a-new-test-for-space-force-acquisition/": {
       "content_hash": "8d0878c7cd30c319",
@@ -2454,6 +2474,11 @@
       "content_hash": "28e258e2026a912f",
       "last_seen": "2026-06-28",
       "title": "Anthropic's Fable 5 could return within days as Trump administration prepares to lift restrictions"
+    },
+    "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/": {
+      "content_hash": "19f9abd2046b3d82",
+      "last_seen": "2026-12-27",
+      "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work"
     },
     "https://the-decoder.com/anthropics-opus-5-blows-past-fable-5-and-gpt-5-6-sol-on-the-benchmark-designed-to-measure-real-intelligence/": {
       "content_hash": "3a0029b55522f640",
@@ -3835,6 +3860,11 @@
       "last_seen": "2026-09-28",
       "title": "Researchers plug GPT-6 Astra directly into a robot and let it clean up an unfamiliar kitchen"
     },
+    "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/": {
+      "content_hash": "d3e96590d84abcab",
+      "last_seen": "2026-12-27",
+      "title": "Researchers test AI agents on cloning popular open-source software without source code"
+    },
     "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/": {
       "content_hash": "a87e109489d522ff",
       "last_seen": "2026-12-06",
@@ -4249,6 +4279,11 @@
       "content_hash": "073ce0173b06c43f",
       "last_seen": "2026-12-10",
       "title": "EU leaders aim to meet China\u2019s Xi Jinping at G20 in Miami"
+    },
+    "https://www.scmp.com/news/china/article/3379404/cousin-slain-chef-jacky-liang-break-news-victims-mother-china": {
+      "content_hash": "ba5f564005558500",
+      "last_seen": "2026-12-27",
+      "title": "Cousin of slain New York chef Jacky Liang to break news to his mother in China"
     },
     "https://www.scmp.com/news/china/diplomacy/article/3356242/beijing-sends-largest-patrol-ship-east-taiwan-after-japan-philippine-boundary-talks?utm_source=rss_feed": {
       "content_hash": "3aae9f42bef140b7",
@@ -4894,6 +4929,11 @@
       "content_hash": "b1bef5ddbd63d67b",
       "last_seen": "2026-12-26",
       "title": "Can China-Russia ties survive a shifting balance of power?"
+    },
+    "https://www.scmp.com/news/china/diplomacy/article/3379392/final-two-years-xi-trump-what-can-they-do-each-other": {
+      "content_hash": "9992779ce94beb84",
+      "last_seen": "2026-12-27",
+      "title": "In the final 2 years of Xi-Trump, what can they do for each other?"
     },
     "https://www.scmp.com/news/china/military/article/3356267/china-urged-fast-track-carrier-fleet-upgrades-japan-boosts-strike-power?utm_source=rss_feed": {
       "content_hash": "9c8c00425572b6d2",
@@ -7141,5 +7181,5 @@
       "title": "Zoox unveils production-ready robotaxi for U.S. expansion"
     }
   },
-  "updated_at": "2026-12-25T20:09:04.590440+00:00"
+  "updated_at": "2026-12-26T20:08:26.341725+00:00"
 }
