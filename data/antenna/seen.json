@@ -175,6 +175,11 @@
       "last_seen": "2026-10-07",
       "title": "OpenAI agents tried to hack Wikipedia tools and flooded it with traffic"
     },
+    "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/": {
+      "content_hash": "58ba7123e9d1d81d",
+      "last_seen": "2026-12-29",
+      "title": "2026 was the year that AI changed security forever"
+    },
     "https://arstechnica.com/space/2026/06/a-chinese-rocket-breaks-apart-dangerously-close-to-the-starlink-constellation/": {
       "content_hash": "16dd21496d67d130",
       "last_seen": "2026-06-16",
@@ -1194,6 +1199,11 @@
       "content_hash": "78b5665b9da2ec01",
       "last_seen": "2026-12-28",
       "title": "SpaceX\u2019s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays"
+    },
+    "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/": {
+      "content_hash": "85fdd324066ac654",
+      "last_seen": "2026-12-29",
+      "title": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair"
     },
     "https://spacenews.com/a-new-test-for-space-force-acquisition/": {
       "content_hash": "8d0878c7cd30c319",
@@ -3832,7 +3842,7 @@
     },
     "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/": {
       "content_hash": "1291fe56c6d0f57f",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts"
     },
     "https://the-decoder.com/pokemon-go-data-helped-train-ai-now-linked-to-military-drones/": {
@@ -4189,6 +4199,11 @@
       "content_hash": "21ddd621c851f131",
       "last_seen": "2026-06-19",
       "title": "Yann LeCun warns AI labs like OpenAI and Anthropic face a \"big bubble explosion\""
+    },
+    "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/": {
+      "content_hash": "247805125ffa23a8",
+      "last_seen": "2026-12-29",
+      "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say"
     },
     "https://the-decoder.com/z-ai-follows-openai-into-loop-transformer-territory-with-its-new-750b-flagship-model/": {
       "content_hash": "55f47637d7c6df97",
@@ -5295,6 +5310,11 @@
       "last_seen": "2026-12-20",
       "title": "China\u2019s Fujian carrier expands long-range strike mix with YJ-15 supersonic missile"
     },
+    "https://www.scmp.com/news/china/military/article/3379543/taiwan-expands-arsenal-less-lethal-weapons-counter-beijings-maritime-militia": {
+      "content_hash": "2bd3958d10f8a7ab",
+      "last_seen": "2026-12-29",
+      "title": "Taiwan expands arsenal of less-lethal weapons to counter Beijing\u2019s maritime militia"
+    },
     "https://www.scmp.com/news/china/politics/article/3357005/surge-ai-related-court-cases-fuels-calls-china-clarify-its-laws?utm_source=rss_feed": {
       "content_hash": "e740520ba526f22d",
       "last_seen": "2026-06-15",
@@ -6220,6 +6240,11 @@
       "last_seen": "2026-12-04",
       "title": "Kim state visit underscores rebound in China-North Korea ties"
     },
+    "https://www.scmp.com/plus/news/china/diplomacy/article/3379535/scmp-plus-year-review-2026-us-china-relations": {
+      "content_hash": "f76698cc0635a482",
+      "last_seen": "2026-12-29",
+      "title": "SCMP Plus\u2019 year in review 2026: US-China relations"
+    },
     "https://www.scmp.com/plus/news/china/science/article/3356331/chinas-new-battery-tech-set-turbocharge-evs-energy-storage?utm_source=rss_feed": {
       "content_hash": "05e65d5476778a2b",
       "last_seen": "2026-06-09",
@@ -6660,6 +6685,11 @@
       "last_seen": "2026-12-26",
       "title": "Tiny trackers are unlocking the lives of insects"
     },
+    "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/": {
+      "content_hash": "468bd8a0c2e6fb31",
+      "last_seen": "2026-12-29",
+      "title": "This invisible light could make indoor air safer"
+    },
     "https://www.therobotreport.com/2026-robotics-handbook-looks-at-humanoids/": {
       "content_hash": "af9c2d7e5c9c7d6b",
       "last_seen": "2026-10-30",
@@ -7055,6 +7085,11 @@
       "last_seen": "2026-11-08",
       "title": "Robot integration brings high-precision production to midmarket manufacturers"
     },
+    "https://www.therobotreport.com/robotics-summit-2027-opens-call-for-speakers/": {
+      "content_hash": "928cbe2d07d4c77e",
+      "last_seen": "2026-12-29",
+      "title": "Robotics Summit 2027 call for speakers ends Dec. 30"
+    },
     "https://www.therobotreport.com/rockwell-automation-acquiring-mobile-robot-maker-agilox/": {
       "content_hash": "f2062870de099c4a",
       "last_seen": "2026-11-19",
@@ -7216,5 +7251,5 @@
       "title": "Zoox unveils production-ready robotaxi for U.S. expansion"
     }
   },
-  "updated_at": "2026-12-27T20:08:55.578739+00:00"
+  "updated_at": "2026-12-28T20:08:10.989144+00:00"
 }
