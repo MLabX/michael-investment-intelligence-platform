@@ -1205,6 +1205,11 @@
       "last_seen": "2026-12-29",
       "title": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair"
     },
+    "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/": {
+      "content_hash": "0ec3e3c51dd30120",
+      "last_seen": "2026-12-30",
+      "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force"
+    },
     "https://spacenews.com/a-new-test-for-space-force-acquisition/": {
       "content_hash": "8d0878c7cd30c319",
       "last_seen": "2026-12-11",
@@ -2114,6 +2119,11 @@
       "content_hash": "ef3a34901b5b01d5",
       "last_seen": "2026-11-09",
       "title": "AI coding agents still need human cleanup on nearly three out of four tasks in a real-world test"
+    },
+    "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/": {
+      "content_hash": "4e0c3a06e32d971d",
+      "last_seen": "2026-12-30",
+      "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest"
     },
     "https://the-decoder.com/ai-designed-drug-appears-to-turn-back-the-bodys-biological-clock-in-early-trial/": {
       "content_hash": "0ec9ee30bba0d4e8",
@@ -3595,6 +3605,11 @@
       "last_seen": "2026-08-03",
       "title": "OpenAI Presence wants to make AI agents production-ready for businesses"
     },
+    "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/": {
+      "content_hash": "f3d1054433526a4d",
+      "last_seen": "2026-12-30",
+      "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO"
+    },
     "https://the-decoder.com/openai-raises-just-11-billion-of-its-30-billion-target-as-big-investors-lose-their-ai-appetite/": {
       "content_hash": "cf8a0616416f7923",
       "last_seen": "2026-11-01",
@@ -4974,6 +4989,16 @@
       "content_hash": "9992779ce94beb84",
       "last_seen": "2026-12-27",
       "title": "In the final 2 years of Xi-Trump, what can they do for each other?"
+    },
+    "https://www.scmp.com/news/china/diplomacy/article/3379692/us-strikes-could-leave-cuba-leaning-china-beijing-unlikely-take-arms": {
+      "content_hash": "cf4c21c0eebd974e",
+      "last_seen": "2026-12-30",
+      "title": "US strikes could leave Cuba leaning on China, but Beijing unlikely to take up arms"
+    },
+    "https://www.scmp.com/news/china/diplomacy/article/3379728/air-chinas-cuba-flight-will-not-take-after-all-following-us-strikes-havana": {
+      "content_hash": "bc40fae491de4088",
+      "last_seen": "2026-12-30",
+      "title": "Air China\u2019s Cuba flight will not take off after all following US strikes on Havana"
     },
     "https://www.scmp.com/news/china/military/article/3356267/china-urged-fast-track-carrier-fleet-upgrades-japan-boosts-strike-power?utm_source=rss_feed": {
       "content_hash": "9c8c00425572b6d2",
@@ -6690,6 +6715,21 @@
       "last_seen": "2026-12-29",
       "title": "This invisible light could make indoor air safer"
     },
+    "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/": {
+      "content_hash": "dde689d64c009f59",
+      "last_seen": "2026-12-30",
+      "title": "How will we know when we\u2019ve found life beyond Earth?"
+    },
+    "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/": {
+      "content_hash": "1000f36422ca47e6",
+      "last_seen": "2026-12-30",
+      "title": "Four predictions for cybersecurity in 2027"
+    },
+    "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/": {
+      "content_hash": "29a26d8523d72d34",
+      "last_seen": "2026-12-30",
+      "title": "10 most popular robotics stories of 2026"
+    },
     "https://www.therobotreport.com/2026-robotics-handbook-looks-at-humanoids/": {
       "content_hash": "af9c2d7e5c9c7d6b",
       "last_seen": "2026-10-30",
@@ -7251,5 +7291,5 @@
       "title": "Zoox unveils production-ready robotaxi for U.S. expansion"
     }
   },
-  "updated_at": "2026-12-28T20:08:10.989144+00:00"
+  "updated_at": "2026-12-29T20:09:51.677816+00:00"
 }
