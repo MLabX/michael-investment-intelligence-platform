@@ -1206,9 +1206,9 @@
       "title": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair"
     },
     "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/": {
-      "content_hash": "0ec3e3c51dd30120",
-      "last_seen": "2026-12-30",
-      "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force"
+      "content_hash": "c52e078bd4647a7e",
+      "last_seen": "2026-12-31",
+      "title": "Poor weather scrubs SpaceX Falcon 9 launch of data satellites for U.S. Space Force"
     },
     "https://spacenews.com/a-new-test-for-space-force-acquisition/": {
       "content_hash": "8d0878c7cd30c319",
@@ -2830,6 +2830,11 @@
       "last_seen": "2026-11-25",
       "title": "Dozens of insiders say OpenAI and Anthropic's unreleased models have outgrown their safety measures"
     },
+    "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/": {
+      "content_hash": "98dd666892fd3b95",
+      "last_seen": "2026-12-31",
+      "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers"
+    },
     "https://the-decoder.com/eu-pools-up-to-e30-billion-for-ai-gigafactories-while-us-tech-giants-casually-spend-20-times-more/": {
       "content_hash": "b1374bfa7008f4c0",
       "last_seen": "2026-08-01",
@@ -3199,6 +3204,11 @@
       "content_hash": "ce276a9d3443b621",
       "last_seen": "2026-10-18",
       "title": "Mathematicians say OpenAI doesn't understand its own Navier-Stokes proof"
+    },
+    "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/": {
+      "content_hash": "f211c369fa757b92",
+      "last_seen": "2026-12-31",
+      "title": "Medical journal NEJM AI makes AI checks a standard part of peer review"
     },
     "https://the-decoder.com/meituan-releases-a-1-6-trillion-parameter-agent-model-that-never-touched-an-nvidia-gpu/": {
       "content_hash": "acf729d800f7e269",
@@ -5000,6 +5010,11 @@
       "last_seen": "2026-12-30",
       "title": "Air China\u2019s Cuba flight will not take off after all following US strikes on Havana"
     },
+    "https://www.scmp.com/news/china/diplomacy/article/3379827/how-china-hawk-mike-waltzs-new-role-trump-mouthpiece-set-clip-his-wings": {
+      "content_hash": "e796d9c91a232c79",
+      "last_seen": "2026-12-31",
+      "title": "How China hawk Mike Waltz\u2019s new role as Trump mouthpiece is set to clip his wings"
+    },
     "https://www.scmp.com/news/china/military/article/3356267/china-urged-fast-track-carrier-fleet-upgrades-japan-boosts-strike-power?utm_source=rss_feed": {
       "content_hash": "9c8c00425572b6d2",
       "last_seen": "2026-06-08",
@@ -5454,6 +5469,11 @@
       "content_hash": "f146571a94e23a73",
       "last_seen": "2026-12-25",
       "title": "Forget Christmas Eve? Chinese state media pushes Korean war victory date"
+    },
+    "https://www.scmp.com/news/china/politics/article/3379789/tourism-chinamaxxing-very-chinese-time-soft-power": {
+      "content_hash": "33bc53e8c025fc6e",
+      "last_seen": "2026-12-31",
+      "title": "From tourism to \u2018Chinamaxxing\u2019, is this a very Chinese time for soft power?"
     },
     "https://www.scmp.com/news/china/science/article/3356321/china-begins-large-scale-delivery-gallium-chips-space-ground-6g-network?utm_source=rss_feed": {
       "content_hash": "5e112270454ea097",
@@ -6725,10 +6745,20 @@
       "last_seen": "2026-12-30",
       "title": "Four predictions for cybersecurity in 2027"
     },
+    "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/": {
+      "content_hash": "0c633131575500f4",
+      "last_seen": "2026-12-31",
+      "title": "Job titles of the future: Neural implant trainer"
+    },
     "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/": {
       "content_hash": "29a26d8523d72d34",
       "last_seen": "2026-12-30",
       "title": "10 most popular robotics stories of 2026"
+    },
+    "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/": {
+      "content_hash": "215586f5d11cff67",
+      "last_seen": "2026-12-31",
+      "title": "10 robotics funding deals worth more than $1B in 2026"
     },
     "https://www.therobotreport.com/2026-robotics-handbook-looks-at-humanoids/": {
       "content_hash": "af9c2d7e5c9c7d6b",
@@ -7255,6 +7285,11 @@
       "last_seen": "2026-12-13",
       "title": "Why cataract surgery is an eye-opening challenge for robots"
     },
+    "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/": {
+      "content_hash": "09ddfa1b48b7c1be",
+      "last_seen": "2026-12-31",
+      "title": "Why demos don\u2019t ship: Inside Anyware Robotics\u2019 deployment engine for physical AI"
+    },
     "https://www.therobotreport.com/why-dexterity-is-physical-ai-real-bottleneck/": {
       "content_hash": "1cf1fb1c1f53bccb",
       "last_seen": "2026-10-11",
@@ -7291,5 +7326,5 @@
       "title": "Zoox unveils production-ready robotaxi for U.S. expansion"
     }
   },
-  "updated_at": "2026-12-29T20:09:51.677816+00:00"
+  "updated_at": "2026-12-30T23:50:40.233399+00:00"
 }
